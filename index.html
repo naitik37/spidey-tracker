@@ -582,12 +582,12 @@ body.light-theme .page .head{border-color:#dedbd3!important}
 .nav button{min-height:42px;padding:10px 12px;border-radius:10px;line-height:1.25}
 main{min-width:0;width:100%}
 main>.page.active{animation:workspaceIn .18s ease-out}
-@keyframes workspaceIn{from{opacity:.82;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes workspaceIn{from{opacity:1;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
 .page .head{gap:12px;align-items:center}
 .page>.card,.page>.grid{min-width:0}
 .page>.grid{align-items:stretch}
 .page>.grid>.card{min-width:0}
-.quick-dock{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.55fr);gap:0 20px;align-items:center;max-width:100%;padding:16px 19px;margin:0 0 18px;border-radius:18px;background:linear-gradient(112deg,#321d35 0%,#1b2e49 58%,#14243b 100%);border:1px solid #65445c;box-shadow:0 10px 28px #0007;isolation:isolate}
+.quick-dock{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.55fr);gap:0 20px;align-items:center;max-width:100%;padding:16px 19px;margin:0 0 18px;border-radius:18px;background:linear-gradient(112deg,#572039 0%,#252c50 48%,#123b61 100%);border:1px solid #a34a68;box-shadow:0 12px 30px #0009,0 0 0 1px #e4475222;isolation:isolate}
 .quick-title{min-width:0;align-items:center}
 .quick-title>div:first-child{min-width:0}
 .quick-title h3{font-size:18px;line-height:1.2;margin:4px 0}
@@ -595,8 +595,21 @@ main>.page.active{animation:workspaceIn .18s ease-out}
 .quick-kicker{font-size:10px;letter-spacing:1.8px}
 .quick-today{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:7px 9px;font-size:11px}
 .quick-today b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.quick-toggle{border:1px solid #52718e;background:#1a3a58;color:#dcecff;border-radius:9px;padding:7px 10px;font:700 11px/1.2 system-ui, sans-serif;cursor:pointer;white-space:nowrap}
-.quick-toggle:hover{filter:brightness(1.14)}
+.quick-toggle{border:1px solid #52718e;background:linear-gradient(110deg,#a92b45,#174f7d);color:#fff;border-radius:9px;padding:7px 10px;font:700 11px/1.2 system-ui, sans-serif;cursor:pointer;white-space:nowrap}
+.quick-toggle:hover{filter:brightness(1.22)}
+/* Restore vivid Spidey contrast in Workspace and Quick Log */
+.nav{background:linear-gradient(160deg,#101d32,#0b1729);border-color:#365477;box-shadow:0 12px 30px #0006}
+.nav button{color:#c0d2e9}
+.nav button.active{background:linear-gradient(100deg,#e13a53 0%,#a92243 58%,#174d79 100%);border:1px solid #f05a70;box-shadow:0 5px 18px #e13a5344;color:#fff}
+.nav button:hover{background:#1b3a5b;color:#fff;border-color:#3d78aa}
+.quick-kicker{color:#ff9aaa;text-shadow:0 0 12px #ff536c55}
+.quick-title h3{color:#fff}
+.quick-title small{color:#d2e2f5}
+.quick-today{color:#f0f6ff}
+.quick-controls select,.quick-controls input{background:#09182b;border-color:#52769a;color:#f4f8ff}
+.quick-controls select:focus,.quick-controls input:focus{border-color:#58b5ff;box-shadow:0 0 0 3px #58b5ff30;outline:0}
+.quick-controls .btn.primary{background:linear-gradient(100deg,#f0445d,#b51f43);border-color:#ff6479;color:#fff;box-shadow:0 5px 16px #ed405544}
+.quick-controls .btn.blue{background:linear-gradient(100deg,#1766a2,#2589d0);border-color:#4ba9f5;color:#fff;box-shadow:0 5px 16px #2589d044}
 .quick-body{min-width:0}
 .quick-controls{grid-template-columns:minmax(150px,.85fr) minmax(160px,1.2fr) auto auto;gap:8px;margin:0}
 .quick-controls select,.quick-controls input{min-height:42px;padding:9px 11px;border-radius:10px}
