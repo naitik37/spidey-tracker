@@ -729,6 +729,45 @@ body.light-theme .hero{background:linear-gradient(108deg,#c93655 0%,#98415f 32%,
 .hero-meta .tag{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center;padding:7px 10px}
 @media(max-width:700px){.hero-meta{gap:7px;margin-top:14px}.hero-meta .tag{font-size:11px;padding:7px 9px}}
 @media(max-width:390px){.hero-meta{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}.hero-meta .tag{width:100%;justify-content:flex-start;text-align:left}}
+
+/* Refined responsive masthead: stronger hierarchy, cleaner controls, no clipped labels */
+header.top{
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;
+  gap:18px;padding:15px 17px;margin:0 0 16px;border:1px solid #3a4964;border-radius:18px;
+  background:linear-gradient(105deg,#111d30f2 0%,#17243bf2 58%,#292039f2 100%);
+  box-shadow:0 10px 28px #0003,inset 0 1px 0 #ffffff0c
+}
+header.top:after{content:"";position:absolute;left:16px;right:16px;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,#ff5269 0%,#d52f55 34%,#75446f 67%,#4b9de3 100%);pointer-events:none}
+header.top .brand{min-width:0;gap:13px}
+header.top .logo{flex:0 0 auto;width:52px;height:52px;display:grid;place-items:center;padding:0;border:1px solid #ff84934d;border-radius:15px;font-size:29px}
+header.top .brand h1{font-size:20px;line-height:1.15;letter-spacing:2.2px;color:#fff}
+header.top .brand small{display:block;margin-top:5px;font-size:10px;font-weight:750;letter-spacing:1.35px;color:#b8c9df}
+header.top .top-actions{min-width:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+header.top .top-actions .btn{min-height:40px;padding:9px 12px;border-radius:11px;font-size:12px;font-weight:750;white-space:nowrap}
+header.top .top-actions .doubt-top-link{background:linear-gradient(110deg,#263e60,#26314c);border-color:#526b8d}
+header.top .top-actions .theme-toggle{background:linear-gradient(110deg,#8e2948,#4a315a);border-color:#b64c69;color:#fff}
+header.top #export{background:linear-gradient(110deg,#1c5681,#24456c);border-color:#477eaa;color:#fff}
+body.light-theme header.top{background:linear-gradient(105deg,#fff 0%,#f7edf2 58%,#eaf2fb 100%);border-color:#d8dce8;box-shadow:0 8px 24px #273a5614,inset 0 1px 0 #ffffff}
+body.light-theme header.top .brand h1{color:#1a2940}
+body.light-theme header.top .brand small{color:#66758b}
+body.light-theme header.top .top-actions .doubt-top-link{background:linear-gradient(110deg,#e9eef7,#dce8f6);border-color:#c6d4e5;color:#263c58}
+body.light-theme header.top .top-actions .theme-toggle{background:linear-gradient(110deg,#c83a58,#8f345a);border-color:#bd3e5b;color:#fff}
+body.light-theme header.top #export{background:linear-gradient(110deg,#286da5,#315e91);border-color:#286da5;color:#fff}
+@media(max-width:700px){
+  header.top{align-items:flex-start;flex-direction:column;gap:12px;padding:13px;margin-bottom:12px;border-radius:15px}
+  header.top .brand{width:100%;gap:10px}
+  header.top .logo{width:44px;height:44px;border-radius:13px;font-size:25px}
+  header.top .brand h1{font-size:17px;letter-spacing:1.7px}
+  header.top .brand small{font-size:9px;letter-spacing:1px}
+  header.top .top-actions{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  header.top .top-actions .btn{width:100%;min-width:0;min-height:42px;padding:8px 5px;font-size:11px;line-height:1.2;white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+  header.top:after{left:12px;right:12px}
+}
+@media(max-width:360px){
+  header.top .top-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  header.top .top-actions .theme-toggle{grid-column:span 2}
+}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
