@@ -1293,6 +1293,47 @@ body.light-theme #quickTodayDate.today-date{
   }
 }
 
+
+/* Final text-contrast pass: readable lettering in both themes */
+body:not(.light-theme){color:#f3f7ff!important}
+body:not(.light-theme) h1,body:not(.light-theme) h2,body:not(.light-theme) h3,body:not(.light-theme) h4,
+body:not(.light-theme) p,body:not(.light-theme) label,body:not(.light-theme) b,body:not(.light-theme) strong,
+body:not(.light-theme) .row,body:not(.light-theme) .item,body:not(.light-theme) .stat,
+body:not(.light-theme) .study-hours-head,body:not(.light-theme) .study-hours-day b{color:#f3f7ff}
+body:not(.light-theme) .muted,body:not(.light-theme) small,body:not(.light-theme) .field label,
+body:not(.light-theme) .stat small,body:not(.light-theme) .item small,body:not(.light-theme) .cloud-user,
+body:not(.light-theme) .study-hours-summary small,body:not(.light-theme) .study-hours-field span,
+body:not(.light-theme) .study-hours-note,body:not(.light-theme) .study-hours-day{color:#aebed3}
+body:not(.light-theme) .hero,body:not(.light-theme) .hero h2,body:not(.light-theme) .hero p,
+body:not(.light-theme) .hero small,body:not(.light-theme) .quick-dock,body:not(.light-theme) .quick-dock h3,
+body:not(.light-theme) .quick-dock p,body:not(.light-theme) .quick-dock b{color:#f5f7ff!important}
+body:not(.light-theme) .quick-dock .muted,body:not(.light-theme) .quick-dock small{color:#c1cee0!important}
+body:not(.light-theme) input,body:not(.light-theme) select,body:not(.light-theme) textarea{color:#f3f7ff}
+body:not(.light-theme) input::placeholder,body:not(.light-theme) textarea::placeholder{color:#8498b3;opacity:1}
+body:not(.light-theme) .btn{color:#edf4ff}
+body:not(.light-theme) .btn.primary,body:not(.light-theme) .btn.blue,
+body:not(.light-theme) .nav button.active{color:#fff!important}
+body.light-theme{color:#1b2b40!important}
+body.light-theme h1,body.light-theme h2,body.light-theme h3,body.light-theme h4,
+body.light-theme p,body.light-theme label,body.light-theme b,body.light-theme strong,
+body.light-theme .row,body.light-theme .item,body.light-theme .stat,
+body.light-theme .study-hours-head,body.light-theme .study-hours-day b{color:#1b2b40}
+body.light-theme .muted,body.light-theme small,body.light-theme .field label,
+body.light-theme .stat small,body.light-theme .item small,body.light-theme .cloud-user,
+body.light-theme .study-hours-summary small,body.light-theme .study-hours-field span,
+body.light-theme .study-hours-note,body.light-theme .study-hours-day{color:#5d6e84}
+body.light-theme .hero,body.light-theme .hero h2,body.light-theme .hero p,
+body.light-theme .hero small{color:#fff!important}
+body.light-theme .quick-dock,body.light-theme .quick-dock h3,
+body.light-theme .quick-dock p,body.light-theme .quick-dock b{color:#20334b!important}
+body.light-theme .quick-dock .muted,body.light-theme .quick-dock small{color:#5a6d84!important}
+body.light-theme input,body.light-theme select,body.light-theme textarea{color:#1b2b40!important}
+body.light-theme input::placeholder,body.light-theme textarea::placeholder{color:#78879a!important;opacity:1}
+body.light-theme .btn{color:#24364d}
+body.light-theme .btn.primary,body.light-theme .btn.blue,
+body.light-theme .nav button.active,body.light-theme #undoTodayLecture{color:#fff!important}
+body.light-theme .tag{color:#31516e}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
