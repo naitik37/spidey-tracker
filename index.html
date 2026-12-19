@@ -1325,6 +1325,197 @@ body.light-theme .btn.primary,body.light-theme .btn.blue,
 body.light-theme .nav button.active,body.light-theme #undoTodayLecture{color:#fff!important}
 body.light-theme .tag{color:#31516e}
 
+
+/* Mobile workspace: keep navigation first and every destination directly reachable */
+@media(max-width:700px){
+  .layout{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:11px!important;
+  }
+  .layout>.nav{order:0!important}
+  .layout>.quick-dock{order:1!important;width:100%!important}
+  .layout>main{order:2!important;width:100%!important}
+  .nav{
+    display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:6px!important;
+    width:100%!important;
+    max-width:100%!important;
+    max-height:none!important;
+    overflow:visible!important;
+    position:relative!important;
+    padding:10px!important;
+    align-self:stretch!important;
+  }
+  .nav:before{
+    content:"WORKSPACE";
+    grid-column:1/-1;
+    display:block;
+    padding:1px 3px 5px;
+    font-size:10px;
+    line-height:1.2;
+    font-weight:850;
+    letter-spacing:1.8px;
+    color:#91b6d8;
+  }
+  .nav button{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    min-width:0!important;
+    min-height:42px!important;
+    padding:8px 5px!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+    text-align:center!important;
+    font-size:10.5px!important;
+    line-height:1.25!important;
+    transform:none!important;
+  }
+}
+@media(max-width:380px){
+  .nav{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+/* Light mode: one coherent porcelain, blue and Spidey-crimson palette */
+body.light-theme{
+  background:
+    radial-gradient(ellipse at 4% 0%,rgba(224,91,119,.10),transparent 34%),
+    radial-gradient(ellipse at 96% 12%,rgba(65,133,190,.12),transparent 38%),
+    #f2f6fb!important;
+  color:#1b2b40!important;
+}
+body.light-theme .wrap{color:#1b2b40!important}
+body.light-theme header.top{
+  background:linear-gradient(108deg,#fff 0%,#fff2f4 38%,#eef4fb 100%)!important;
+  border-color:#d8b3c0!important;
+  box-shadow:0 9px 25px rgba(38,61,89,.09)!important;
+}
+body.light-theme header.top .brand h1{color:#1b2b40!important;text-shadow:none!important}
+body.light-theme header.top .brand small{color:#63758b!important}
+body.light-theme .hero{
+  background:linear-gradient(112deg,#df526b 0%,#b65370 32%,#806987 63%,#477ca5 100%)!important;
+  border:1px solid #d59aaa!important;
+  box-shadow:0 9px 22px rgba(52,72,100,.12)!important;
+  color:#fff!important;
+}
+body.light-theme .hero h2,
+body.light-theme .hero p,
+body.light-theme .hero small{color:#fff!important}
+body.light-theme .stat,
+body.light-theme .card{
+  background:linear-gradient(145deg,#ffffff 0%,#f7faff 100%)!important;
+  border:1px solid #d8e2ed!important;
+  box-shadow:0 5px 16px rgba(39,65,94,.055)!important;
+  color:#1b2b40!important;
+}
+body.light-theme .stat:after{opacity:.82}
+body.light-theme .nav{
+  background:linear-gradient(145deg,#fff 0%,#f0f5fb 100%)!important;
+  border:1px solid #d4dfeb!important;
+  box-shadow:0 6px 18px rgba(39,65,94,.07)!important;
+}
+body.light-theme .nav:before{color:#597b9b!important}
+body.light-theme .nav button{
+  color:#405872!important;
+  background:transparent!important;
+  border:1px solid transparent!important;
+}
+body.light-theme .nav button.active{
+  background:linear-gradient(105deg,#df405c 0%,#a83255 55%,#315f88 100%)!important;
+  color:#fff!important;
+  border-color:#c95a76!important;
+  box-shadow:0 4px 11px rgba(165,48,82,.16)!important;
+}
+body.light-theme .nav button:hover:not(.active){
+  background:#e8f0f8!important;
+  color:#1d3e5c!important;
+}
+body.light-theme .quick-dock{
+  background:linear-gradient(112deg,#f7f0f5 0%,#edf2fa 58%,#e7f0fa 100%)!important;
+  border:1px solid #d1c5d4!important;
+  box-shadow:0 6px 18px rgba(43,65,94,.075)!important;
+  color:#1b2b40!important;
+}
+body.light-theme .quick-dock h3,
+body.light-theme .quick-dock p,
+body.light-theme .quick-dock b{color:#20334b!important}
+body.light-theme .quick-dock .muted,
+body.light-theme .quick-dock small{color:#5b6f86!important}
+body.light-theme .quick-kicker{color:#8d4265!important}
+body.light-theme .item{
+  background:linear-gradient(110deg,#f6f9fd 0%,#edf3fa 100%)!important;
+  border:1px solid #d9e3ee!important;
+  color:#243a53!important;
+}
+body.light-theme .muted,
+body.light-theme small,
+body.light-theme .field label,
+body.light-theme .stat small,
+body.light-theme .item small,
+body.light-theme .study-hours-note,
+body.light-theme .study-hours-day{color:#63758b!important}
+body.light-theme input,
+body.light-theme select,
+body.light-theme textarea,
+body.light-theme .quick-controls select,
+body.light-theme .quick-controls input{
+  background:#fff!important;
+  color:#1b2b40!important;
+  border:1px solid #cbd8e6!important;
+}
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder{color:#8796a8!important;opacity:1}
+body.light-theme select option{background:#fff!important;color:#1b2b40!important}
+body.light-theme .btn{
+  background:linear-gradient(180deg,#fff 0%,#edf3f9 100%)!important;
+  color:#29435d!important;
+  border:1px solid #cbd9e7!important;
+  box-shadow:0 2px 6px rgba(38,65,94,.05)!important;
+}
+body.light-theme .btn.primary,
+body.light-theme .quick-controls .btn.primary{
+  background:linear-gradient(105deg,#e44761 0%,#b52e51 100%)!important;
+  border-color:#d64b66!important;
+  color:#fff!important;
+}
+body.light-theme .btn.blue,
+body.light-theme .quick-controls .btn.blue{
+  background:linear-gradient(105deg,#3189c2 0%,#245f91 100%)!important;
+  border-color:#347caf!important;
+  color:#fff!important;
+}
+body.light-theme .tag{
+  background:#e7f0f8!important;
+  color:#315a7b!important;
+  border:1px solid #d2e0ec!important;
+}
+body.light-theme #date.today-date,
+body.light-theme #quickTodayDate.today-date{
+  background:linear-gradient(110deg,#d8ebff 0%,#d7f0ed 55%,#d9f2e5 100%)!important;
+  color:#174b65!important;
+  border:1px solid #a9d6d0!important;
+  box-shadow:none!important;
+}
+body.light-theme .bar{background:#e0e8f1!important}
+body.light-theme .bar i{background:linear-gradient(90deg,#318ac4,#2aa783)!important}
+body.light-theme table{color:#243a53!important}
+body.light-theme th{background:#eaf1f8!important;color:#405a73!important}
+body.light-theme td{border-color:#e0e7ef!important}
+body.light-theme .cloud-panel{
+  background:linear-gradient(110deg,#fff 0%,#f0f5fb 70%,#fff1f4 100%)!important;
+  border-color:#d6e0eb!important;
+  color:#1b2b40!important;
+}
+body.light-theme .cloud-panel b,
+body.light-theme .cloud-panel strong{color:#1b2b40!important}
+body.light-theme .cloud-user,
+body.light-theme .cloud-status{color:#63758b!important}
+body.light-theme .page .head{border-color:#d8e2ed!important}
+body.light-theme .page .head h2{color:#1b2b40!important}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
