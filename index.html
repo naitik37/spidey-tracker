@@ -1281,17 +1281,8 @@ body.light-theme #quickTodayDate.today-date{
 .hero{box-shadow:0 14px 34px rgba(0,0,0,.24)!important}
 
 
-/* Desktop-only: match the more balanced mobile crimson–burgundy–blue blend */
-@media(min-width:701px){
-  body:not(.light-theme) .hero{
-    background:linear-gradient(112deg,#d9435a 0%,#a13b5b 19%,#68435f 43%,#365477 72%,#173f68 100%)!important;
-    border-color:rgba(190,91,119,.40)!important;
-  }
-  body.light-theme .hero{
-    background:linear-gradient(112deg,#df526b 0%,#b65370 19%,#806987 43%,#6380a0 72%,#4c7fa5 100%)!important;
-    border-color:rgba(204,111,139,.36)!important;
-  }
-}
+/* Keep the same approved Spidey header gradient on laptop and mobile.
+   The shared hero colours above are now used at every screen width. */
 
 
 /* Final text-contrast pass: readable lettering in both themes */
