@@ -361,6 +361,68 @@ body.light-theme .top{background:linear-gradient(115deg,#fff 0%,#f5f8fb 72%,#fff
  .top-actions{gap:5px}
  .top-actions .btn{font-size:9px;padding:7px 3px}
 }
+
+/* SPIDEY UI SYSTEM v2 — consistent refinement across every workspace section */
+:root{--bg:#080f1b;--panel:#111e30;--panel2:#172a40;--line:#2b435d;--txt:#f1f6fc;--muted:#9bacc0;--red:#e6425b;--blue:#58b7e9;--green:#53cda5;--surface-shadow:0 10px 28px #02081338}
+body{letter-spacing:.05px;background-color:var(--bg);background-image:radial-gradient(ellipse at 12% 0%,#18365335,transparent 34%),radial-gradient(ellipse at 100% 35%,#64283a18,transparent 30%)}
+.wrap{max-width:1480px;padding:24px clamp(14px,2.2vw,32px)}
+.layout{grid-template-columns:218px minmax(0,1fr);gap:20px;align-items:start}
+.nav{padding:10px;gap:5px;border-radius:18px;background:linear-gradient(180deg,#111f32,#0d1929);border-color:#2a4058;box-shadow:var(--surface-shadow)}
+.nav button{min-height:42px;padding:10px 12px;border-radius:11px;font-size:13px;font-weight:650;letter-spacing:.1px;transition:background .18s,border-color .18s,transform .18s}
+.nav button.active{background:linear-gradient(105deg,#d83d57,#922b45);border-color:#e65a70;box-shadow:0 5px 15px #d83d5726;color:#fff}
+.nav button:hover:not(.active){background:#1a3048;border-color:#2d4a65;transform:translateX(2px);color:#e8f2fb}
+main{min-width:0}
+.page{min-width:0;animation:spideyPageIn .22s ease-out}
+@keyframes spideyPageIn{from{opacity:.75;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.page .head{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 18px;padding:0 2px 14px;border-bottom:1px solid #2a4057}
+.page .head h2,.head h2{font-size:clamp(21px,2vw,27px);font-weight:800;letter-spacing:-.7px}
+.card{padding:clamp(16px,1.5vw,22px);margin-bottom:15px;border-radius:17px;background:linear-gradient(145deg,#14243a 0%,#101c2d 78%);border:1px solid #2b425b;box-shadow:0 8px 24px #02081326;min-width:0}
+.card h3{font-size:15px;font-weight:750;letter-spacing:.1px;margin-bottom:12px}
+.grid{gap:15px;align-items:start}
+.item{padding:13px 14px;border-radius:13px;background:linear-gradient(145deg,#192d45,#14243a);border:1px solid #2b435c}
+.stat{border-radius:16px;padding:18px 19px;background:linear-gradient(145deg,#14243a,#101b2b);border:1px solid #2b435c;box-shadow:0 7px 22px #02081324}
+.stat strong{font-size:clamp(25px,2.2vw,32px);font-weight:850;letter-spacing:-1px}
+.stat small{font-size:10px;letter-spacing:1.15px}
+.btn{min-height:38px;border-radius:10px;padding:9px 13px;font-weight:700;transition:transform .16s,filter .16s,box-shadow .16s}
+.btn.primary{background:linear-gradient(105deg,#e0445d,#b62d49);border-color:#e44b64;box-shadow:0 5px 14px #d83d5725}
+.btn.blue{background:linear-gradient(105deg,#247da9,#18577b);border-color:#287fa8}
+.field{margin:12px 0}
+.field label{font-size:11px;font-weight:750;letter-spacing:.35px;margin-bottom:6px}
+.field input,.field select,.field textarea,.quick-controls input,.quick-controls select,.cloud-fields input{min-height:42px;border-radius:10px;padding:10px 12px;border:1px solid #344d66;background:#0c1929;color:var(--txt);outline:none;transition:border-color .15s,box-shadow .15s}
+.field textarea{min-height:100px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus,.quick-controls input:focus,.quick-controls select:focus{border-color:#54aee0;box-shadow:0 0 0 3px #54aee01c}
+table{border-collapse:separate;border-spacing:0;width:100%;overflow:hidden;border-radius:12px}
+th,td{padding:11px 12px;border-bottom:1px solid #2a4057;text-align:left}
+th{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:#a9bdd0;background:#172b42}
+tr:last-child td{border-bottom:0}
+.tag{border-radius:8px;padding:5px 9px;font-size:11px;font-weight:700}
+.bar{height:9px;border-radius:20px;background:#293d55}
+.bar i{border-radius:20px}
+.quick-dock{border-radius:18px;padding:16px 18px;background:linear-gradient(112deg,#172d48,#14253d 65%,#302033);border:1px solid #3b5570;box-shadow:0 10px 28px #02081348}
+.quick-controls{gap:9px}
+.quick-controls .btn{min-height:42px}
+.empty{padding:22px;border-radius:13px;border:1px dashed #40566d;background:#111e2e;color:#a9bacb}
+.note{border-radius:11px}
+body.light-theme{--bg:#f1f4f7;--panel:#fff;--panel2:#edf2f6;--line:#d7e0e8;--txt:#1b2a3a;--muted:#65788b;background-color:#f1f4f7;background-image:radial-gradient(ellipse at 8% 0%,#dfeaf1 0,transparent 35%),radial-gradient(ellipse at 100% 28%,#f5e5e8 0,transparent 32%)}
+body.light-theme .nav{background:linear-gradient(180deg,#fff,#f6f8fa)!important;border-color:#d8e1e9!important;box-shadow:0 8px 24px #263d500e}
+body.light-theme .nav button{color:#5b7083}
+body.light-theme .nav button.active{background:linear-gradient(105deg,#d83d57,#982b45)!important;color:#fff!important}
+body.light-theme .nav button:hover:not(.active){background:#edf2f6!important;color:#20394e!important}
+body.light-theme .page .head{border-color:#dce4ea}
+body.light-theme .card,body.light-theme .stat{background:linear-gradient(145deg,#fff,#f9fbfc)!important;border-color:#d9e2e9!important;box-shadow:0 7px 20px #263d500c!important;color:#1b2a3a}
+body.light-theme .item{background:linear-gradient(145deg,#f7f9fb,#eef3f6)!important;border-color:#dce4ea!important}
+body.light-theme .field input,body.light-theme .field select,body.light-theme .field textarea,body.light-theme .quick-controls input,body.light-theme .quick-controls select,body.light-theme .cloud-fields input{background:#fff!important;color:#1b2a3a!important;border-color:#ccd8e2!important}
+body.light-theme th{background:#edf2f6;color:#526a7e}
+body.light-theme td{border-color:#e1e7ec}
+body.light-theme .empty{background:#f8fafb;border-color:#cbd8e1;color:#65788b}
+body.light-theme .bar{background:#e1e8ed}
+body.light-theme .quick-dock{background:linear-gradient(112deg,#fff2f4,#f3f7fa 68%,#edf4f8)!important;border-color:#e2cdd3!important;color:#1b2a3a}
+body.light-theme .quick-dock h3,body.light-theme .quick-dock b{color:#1b2a3a}
+@media(min-width:1200px){.wrap{padding-left:30px;padding-right:30px}.layout{grid-template-columns:224px minmax(0,1fr);gap:22px}.nav{top:16px}.grid{gap:17px}.card{padding:21px}}
+@media(max-width:980px){.wrap{padding:16px}.layout{grid-template-columns:minmax(0,1fr);gap:13px}.nav{position:sticky;top:0;z-index:25;flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;padding:7px;border-radius:13px;backdrop-filter:blur(16px)}.nav button{flex:0 0 auto;min-height:38px;padding:8px 11px}.quick-dock{top:5px}.page .head{margin-bottom:14px}}
+@media(max-width:700px){.wrap{padding:11px}.layout{gap:10px}.nav{margin:0 -1px;padding:6px;gap:4px}.nav button{font-size:11px;min-height:36px;padding:7px 10px;border-radius:9px}.quick-dock{position:relative;top:auto;padding:13px;border-radius:15px}.card{padding:15px;border-radius:14px;margin-bottom:11px}.grid{grid-template-columns:1fr;gap:10px}.page .head{align-items:center;flex-direction:row;padding-bottom:11px;margin-bottom:13px}.page .head h2,.head h2{font-size:21px}.stats{gap:9px;margin-bottom:12px}.stat{padding:13px;border-radius:13px}.stat strong{font-size:25px}.quick-title{align-items:flex-start}.quick-title h3{font-size:15px}.quick-controls{grid-template-columns:1fr 1fr;gap:7px}.quick-controls select,.quick-controls input{grid-column:1/-1}.quick-controls .btn{width:100%;min-height:40px}.row{gap:8px;flex-wrap:wrap}.field{margin:10px 0}.field input,.field select,.field textarea{font-size:16px;min-height:44px}.btn{min-height:40px}.table-wrap{max-width:100%;overflow-x:auto}table{min-width:560px}th,td{padding:9px 10px;font-size:12px}}
+@media(max-width:420px){.wrap{padding:8px}.nav{border-radius:11px}.nav button{font-size:10px;padding:7px 9px}.stats{gap:7px}.stat{padding:11px}.stat small{font-size:9px}.stat strong{font-size:23px}.card{padding:13px}.page .head h2,.head h2{font-size:19px}.quick-title{gap:7px}.quick-today{font-size:10px}.quick-controls{gap:6px}.quick-controls .btn{font-size:11px;padding:9px 6px}}
+@media(prefers-reduced-motion:reduce){.page{animation:none}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><span class="tag" id="date"></span> <span class="tag" id="examCountdown">Calculating exam countdown…</span> <span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span> <span class="tag">DAILY GOAL · 3 LECTURES</span> <span class="tag" style="background:#214d42;color:#a7f3d0">UPDATED · 18 DEC 2026</span></section>
