@@ -1518,13 +1518,7 @@ body.light-theme .page .head h2{color:#1b2b40!important}
 
 
 /* Final mobile workspace access + cohesive light theme */
-@media(max-width:700px){
-  .layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:start!important;gap:10px!important}
-  .layout>.nav{position:sticky!important;top:5px!important;z-index:100!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;width:100%!important;max-height:none!important;overflow:visible!important;padding:7px!important}
-  .layout>.nav button{min-width:0!important;width:100%!important;min-height:38px!important;padding:8px 4px!important;white-space:normal!important;text-align:center!important;line-height:1.2!important;font-size:11px!important;overflow-wrap:anywhere!important}
-  .layout>.quick-dock{grid-row:auto!important;width:100%!important}
-  .layout>main{min-width:0!important;width:100%!important}
-}
+/* Mobile workspace navigation restored to its earlier compact, scrollable style. */
 body.light-theme{
   color-scheme:light!important;
   --bg:#edf3f9!important;--panel:#ffffff!important;--panel2:#edf3f9!important;
