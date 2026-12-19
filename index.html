@@ -769,6 +769,114 @@ body.light-theme header.top #export{background:linear-gradient(110deg,#287eb9,#3
 }
 @media(max-width:360px){header.top .top-actions{grid-template-columns:repeat(2,minmax(0,1fr))}header.top .top-actions .theme-toggle{grid-column:span 2}}
 
+
+/* ColorOS-inspired Living Flow: selective frosted glass, contour light and tactile feedback */
+:root{--glass-edge:rgba(255,255,255,.17);--glass-highlight:rgba(255,255,255,.10)}
+body:not(.light-theme) .cloud-panel,
+body:not(.light-theme) .quick-dock,
+body:not(.light-theme) .nav,
+body:not(.light-theme) .card,
+body:not(.light-theme) .stat{
+  -webkit-backdrop-filter:blur(18px) saturate(145%);
+  backdrop-filter:blur(18px) saturate(145%);
+  border-color:rgba(145,183,224,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.075),0 12px 30px rgba(0,0,0,.22);
+}
+body:not(.light-theme) .cloud-panel{
+  background:linear-gradient(118deg,rgba(129,35,67,.34),rgba(25,48,77,.72) 58%,rgba(26,63,96,.48))!important;
+  border-color:rgba(255,92,122,.34);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 12px 32px #0005,0 0 24px rgba(239,53,88,.10);
+}
+body:not(.light-theme) .quick-dock{
+  background:linear-gradient(112deg,rgba(126,32,63,.50),rgba(39,43,70,.78) 48%,rgba(25,58,88,.78))!important;
+  border:1px solid rgba(255,105,132,.42)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 14px 34px #0007,0 0 26px rgba(238,48,83,.13)!important;
+}
+body:not(.light-theme) .nav{
+  background:linear-gradient(155deg,rgba(21,35,57,.82),rgba(10,22,39,.88))!important;
+  border-color:rgba(110,160,210,.28);
+}
+body:not(.light-theme) .card,
+body:not(.light-theme) .stat{
+  background:linear-gradient(145deg,rgba(25,43,67,.88),rgba(13,26,44,.90))!important;
+  border-color:rgba(116,158,204,.22);
+}
+body:not(.light-theme) .stat{box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 10px 26px #0004,0 0 18px rgba(68,147,219,.055)}
+body:not(.light-theme) .item{
+  background:linear-gradient(120deg,rgba(34,54,80,.82),rgba(19,36,59,.88));
+  border-color:rgba(125,166,210,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.055);
+}
+body:not(.light-theme) .hero{
+  position:relative;isolation:isolate;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 20px 54px #0006,0 0 32px rgba(229,43,79,.18)!important;
+}
+body:not(.light-theme) .hero:before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(125deg,rgba(255,255,255,.13),transparent 35%,rgba(95,174,235,.08) 78%,transparent);
+}
+body:not(.light-theme) .hero>*{position:relative;z-index:1}
+body:not(.light-theme) .btn,
+body:not(.light-theme) .nav button{
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,border-color .22s,filter .22s,background .22s;
+}
+body:not(.light-theme) .btn:focus-visible,
+body:not(.light-theme) .nav button:focus-visible,
+body:not(.light-theme) input:focus-visible,
+body:not(.light-theme) select:focus-visible,
+body:not(.light-theme) textarea:focus-visible{
+  outline:0;border-color:#ff7188!important;
+  box-shadow:0 0 0 3px rgba(255,74,108,.20),0 0 20px rgba(255,57,94,.20)!important;
+}
+body:not(.light-theme) .btn:active,
+body:not(.light-theme) .nav button:active{transform:scale(.975)}
+body:not(.light-theme) .btn.primary{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 5px 18px rgba(238,44,79,.24)}
+body:not(.light-theme) .nav button.active{box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 6px 20px rgba(226,48,83,.22)}
+body.light-theme .cloud-panel,
+body.light-theme .quick-dock,
+body.light-theme .nav,
+body.light-theme .card,
+body.light-theme .stat{
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.86),0 10px 28px rgba(38,62,91,.09);
+}
+body.light-theme .cloud-panel{
+  background:linear-gradient(118deg,rgba(255,235,241,.82),rgba(239,246,255,.88) 58%,rgba(231,242,252,.82))!important;
+  border-color:rgba(199,133,157,.42);
+}
+body.light-theme .quick-dock{
+  background:linear-gradient(112deg,rgba(255,235,241,.91),rgba(240,242,251,.90) 52%,rgba(225,240,252,.92))!important;
+  border-color:rgba(204,125,151,.48)!important;
+  box-shadow:inset 0 1px 0 #ffffff,0 12px 30px rgba(42,65,94,.12),0 0 20px rgba(214,51,87,.07)!important;
+}
+body.light-theme .nav{background:linear-gradient(155deg,rgba(255,255,255,.92),rgba(238,244,251,.92))!important}
+body.light-theme .card,
+body.light-theme .stat{background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(242,247,252,.92))!important}
+body.light-theme .item{background:linear-gradient(120deg,rgba(255,255,255,.94),rgba(237,243,250,.92));box-shadow:inset 0 1px 0 #fff}
+body.light-theme .hero{box-shadow:inset 0 1px 0 rgba(255,255,255,.30),0 18px 44px rgba(48,63,90,.15),0 0 26px rgba(211,49,86,.10)!important}
+body.light-theme .btn,
+body.light-theme .nav button{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,border-color .22s,filter .22s}
+body.light-theme .btn:focus-visible,
+body.light-theme .nav button:focus-visible,
+body.light-theme input:focus-visible,
+body.light-theme select:focus-visible,
+body.light-theme textarea:focus-visible{
+  outline:0;border-color:#d94363!important;box-shadow:0 0 0 3px rgba(217,57,93,.13),0 0 16px rgba(217,57,93,.12)!important;
+}
+body.light-theme .btn:active,
+body.light-theme .nav button:active{transform:scale(.975)}
+@media(hover:hover) and (pointer:fine){
+  body:not(.light-theme) .card:hover,
+  body:not(.light-theme) .stat:hover{border-color:rgba(115,173,226,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 14px 32px #0005,0 0 18px rgba(78,156,224,.08)}
+  body:not(.light-theme) .item:hover{border-color:rgba(255,104,132,.30)}
+  body.light-theme .card:hover,
+  body.light-theme .stat:hover{border-color:#c3d3e5;box-shadow:inset 0 1px 0 #fff,0 14px 30px rgba(42,65,94,.12)}
+}
+@media(prefers-reduced-motion:reduce){
+  body .btn,body .nav button{transition:none!important}
+}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
