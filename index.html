@@ -892,13 +892,161 @@ body.light-theme #undoTodayLecture{
   box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 10px rgba(202,55,80,.13)!important;
 }
 
+
+/* Unified Spidey visual system — consistent surfaces, spacing and controls */
+:root{
+  --surface-a:#14243a;
+  --surface-b:#101d30;
+  --surface-edge:#304963;
+  --surface-soft:#1a2c43;
+  --accent-red:#f04a60;
+  --accent-blue:#5aaee8;
+}
+body:not(.light-theme){
+  background:
+    radial-gradient(ellipse at 92% 0%,rgba(171,43,75,.15),transparent 30%),
+    radial-gradient(ellipse at 5% 16%,rgba(47,104,157,.16),transparent 34%),
+    #080f1c!important;
+}
+body:not(.light-theme) .cloud-panel,
+body:not(.light-theme) .card,
+body:not(.light-theme) .stat,
+body:not(.light-theme) .nav,
+body:not(.light-theme) .quick-dock{
+  background:linear-gradient(145deg,rgba(22,39,61,.96),rgba(14,27,44,.97))!important;
+  border:1px solid var(--surface-edge)!important;
+  border-radius:18px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.055),0 8px 24px rgba(0,0,0,.18)!important;
+}
+body:not(.light-theme) .hero{
+  background:linear-gradient(108deg,rgba(207,48,75,.88) 0%,rgba(137,48,79,.88) 40%,rgba(34,67,101,.96) 100%)!important;
+  border:1px solid rgba(235,105,128,.55)!important;
+  border-radius:20px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 12px 32px rgba(0,0,0,.22)!important;
+}
+body:not(.light-theme) .quick-dock{
+  background:linear-gradient(112deg,rgba(34,39,61,.98),rgba(19,37,59,.98))!important;
+  border-color:#405a78!important;
+}
+body:not(.light-theme) .stat{background:linear-gradient(145deg,#172a42,#112035)!important}
+body:not(.light-theme) .item{
+  background:linear-gradient(120deg,#1a2d45,#15263c)!important;
+  border:1px solid #304963!important;
+  border-radius:12px!important;
+}
+body:not(.light-theme) .nav{background:linear-gradient(145deg,#111f33,#0e1a2c)!important}
+body:not(.light-theme) .nav button{border-radius:10px!important}
+body:not(.light-theme) .nav button.active{
+  background:linear-gradient(105deg,#df4058,#a83253 58%,#285b84)!important;
+  border-color:#d85a70!important;
+}
+body:not(.light-theme) .page .head{
+  border-bottom:1px solid #2b415b!important;
+  padding-bottom:12px!important;
+  margin-bottom:16px!important;
+}
+body:not(.light-theme) .field input,
+body:not(.light-theme) .field select,
+body:not(.light-theme) .field textarea,
+body:not(.light-theme) .quick-controls select,
+body:not(.light-theme) .quick-controls input,
+body:not(.light-theme) .cloud-fields input{
+  background:#0d1a2b!important;
+  border:1px solid #354f6d!important;
+  border-radius:11px!important;
+}
+body:not(.light-theme) .btn{
+  border-radius:10px!important;
+}
+body:not(.light-theme) .tag{
+  border-radius:8px!important;
+  background:#203a56!important;
+  border:1px solid #355574!important;
+}
+body:not(.light-theme) .quick-today .today-date{
+  background:linear-gradient(110deg,#174b40,#17634f)!important;
+  border-color:#3caa83!important;
+  color:#e6fff4!important;
+  box-shadow:0 0 12px rgba(48,193,143,.13)!important;
+}
+body.light-theme{
+  background:
+    radial-gradient(ellipse at 95% 0%,rgba(223,91,119,.08),transparent 30%),
+    radial-gradient(ellipse at 5% 15%,rgba(65,130,183,.08),transparent 34%),
+    #f2f5f9!important;
+}
+body.light-theme .cloud-panel,
+body.light-theme .card,
+body.light-theme .stat,
+body.light-theme .nav,
+body.light-theme .quick-dock{
+  background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(240,245,251,.97))!important;
+  border:1px solid #d4dfeb!important;
+  border-radius:18px!important;
+  box-shadow:inset 0 1px 0 #fff,0 7px 22px rgba(36,61,91,.07)!important;
+}
+body.light-theme .hero{
+  background:linear-gradient(108deg,#d94a63 0%,#a94d6b 43%,#3e709b 100%)!important;
+  border:1px solid #d78fa2!important;
+  border-radius:20px!important;
+  box-shadow:0 10px 28px rgba(55,71,98,.12)!important;
+}
+body.light-theme .quick-dock{
+  background:linear-gradient(112deg,#fff4f5,#f0f3fa 58%,#eaf2fa)!important;
+  border-color:#d7c1cb!important;
+}
+body.light-theme .item{
+  background:linear-gradient(120deg,#fff,#f0f4f9)!important;
+  border:1px solid #d8e2ed!important;
+  border-radius:12px!important;
+}
+body.light-theme .nav button{border-radius:10px!important}
+body.light-theme .nav button.active{
+  background:linear-gradient(105deg,#df4058,#a83253 58%,#285b84)!important;
+  border-color:#d85a70!important;color:#fff!important;
+}
+body.light-theme .page .head{border-bottom:1px solid #d7e1eb!important}
+body.light-theme .field input,
+body.light-theme .field select,
+body.light-theme .field textarea,
+body.light-theme .quick-controls select,
+body.light-theme .quick-controls input,
+body.light-theme .cloud-fields input{
+  background:#fff!important;border:1px solid #cbd8e6!important;border-radius:11px!important;
+}
+body.light-theme .quick-today .today-date{
+  background:linear-gradient(110deg,#dff7eb,#c8f0df)!important;
+  border-color:#9bd7bb!important;color:#145c42!important;
+  box-shadow:none!important;
+}
+body.light-theme .page .head h2{color:#1c3048!important}
+@media(max-width:700px){
+  .wrap{padding:11px!important}
+  .hero{margin:14px 0!important}
+  .stats{gap:10px!important;margin-bottom:14px!important}
+  .layout{gap:12px!important}
+  .nav{border-radius:14px!important}
+  .quick-dock{border-radius:16px!important}
+  .quick-title{align-items:flex-start!important}
+  .quick-today{align-items:flex-end!important;gap:5px!important}
+  .quick-today .today-date{font-size:10px!important;padding:5px 8px!important;white-space:nowrap!important}
+}
+@media(hover:hover) and (pointer:fine){
+  body:not(.light-theme) .card:hover,
+  body:not(.light-theme) .stat:hover,
+  body:not(.light-theme) .item:hover{border-color:#496887!important}
+  body.light-theme .card:hover,
+  body.light-theme .stat:hover,
+  body.light-theme .item:hover{border-color:#bdcede!important}
+}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
 <section class="stats"><div class="stat"><small>LECTURES COMPLETED</small><strong id="sLectures">0</strong><small id="sLectureSub">of 63 planned</small></div><div class="stat"><small>REVISION SESSIONS</small><strong id="sRevision">0</strong><small>Sessions logged</small></div><div class="stat"><small>TESTS COMPLETED</small><strong id="sTests">0</strong><small>Performance records</small></div><div class="stat"><small>OPEN BACKLOG</small><strong id="sBacklog">0</strong><small>Pending missions</small></div></section>
 <div class="layout"><nav class="nav" id="nav"><button class="active" data-page="overview">⌂ Overview</button><button data-page="lectures">▤ Lectures</button><button data-page="planner">☑ Mission planner</button><button data-page="backlog">⚑ Backlog radar</button><button data-page="revision">↻ Revision</button><button data-page="tests">★ Test centre</button><button data-page="analytics">◫ Analytics</button><button data-page="chapters">▦ Chapters</button><button data-page="calendar">▦ Calendar</button><button data-page="practice">✎ Practice</button><button data-page="notes">▤ Notes</button><button data-page="settings">⚙ Settings & backup</button></nav>
 <main>
-<div class="quick-dock card"><div class="quick-title"><div><span class="quick-kicker">⚡ QUICK LOG</span><h3>Lecture completed?</h3><small class="muted">Log it in one tap — available from every section.</small></div><div class="quick-today"><b id="quickDockCount">0 / 3 today</b></div></div><div class="quick-body" id="quickDockBody"><div class="quick-controls"><select id="quickLectureSubject" aria-label="Select subject"></select><input id="quickLectureTopic" aria-label="Lecture topic" placeholder="Lecture / topic (optional)"><button class="btn primary" id="quickLogLecture" type="button">＋ Log lecture</button><button class="btn" id="undoTodayLecture" type="button">Undo</button></div><div id="todayLectureLog" class="quick-log-list"></div></div></div>
+<div class="quick-dock card"><div class="quick-title"><div><span class="quick-kicker">⚡ QUICK LOG</span><h3>Lecture completed?</h3><small class="muted">Log it in one tap — available from every section.</small></div><div class="quick-today"><span class="tag today-date" id="quickTodayDate"></span><b id="quickDockCount">0 / 3 today</b></div></div><div class="quick-body" id="quickDockBody"><div class="quick-controls"><select id="quickLectureSubject" aria-label="Select subject"></select><input id="quickLectureTopic" aria-label="Lecture topic" placeholder="Lecture / topic (optional)"><button class="btn primary" id="quickLogLecture" type="button">＋ Log lecture</button><button class="btn" id="undoTodayLecture" type="button">Undo</button></div><div id="todayLectureLog" class="quick-log-list"></div></div></div>
 <section class="page active" id="overview"><div class="head"><h2>Mission overview</h2></div><div class="card"><div class="row"><b>Overall lecture completion</b><b id="overallPct">0%</b></div><div class="bar"><i id="overallBar" style="width:0%"></i></div><div class="row muted"><span id="overallDone">0 completed</span><span id="overallLeft">0 remaining</span></div></div><div class="grid"><div class="card"><h3>Subject command</h3><div id="homeSubjects"></div></div><div class="card"><h3>Today's missions</h3><div id="homeTasks"></div></div></div><div class="card"><h3>🕷️ Daily motivation for Naitik</h3><p id="dailyQuote" style="font-size:18px;font-weight:650;line-height:1.45">“Small progress, repeated daily, becomes extraordinary.”</p><p class="muted" id="quoteAuthor">— Your Spider-Man rule</p><button class="btn blue" id="dailyQuoteBtn" type="button">✦ Daily quote</button></div><div class="card"><h3>Spider identity & daily challenge</h3><div class="grid"><div><div class="row"><b id="spiderRank">Friendly Neighbourhood Student</b><span class="tag" id="xpCount">0 XP</span></div><div class="bar"><i id="xpBar" style="width:0%"></i></div><p class="muted" id="streakText">Your consistency streak will appear here.</p><button class="btn blue" id="dailyStreakBtn" type="button">🔥 Claim today's streak</button><p class="muted" id="dailyStreakHint" style="font-size:11px;margin:7px 0">Check in once each day to build your streak.</p><div id="achievementList" class="actions"></div></div><div><b>Today's web challenge</b><p id="challengeText" class="muted">Complete one meaningful study mission.</p><button class="btn blue" id="newChallenge" type="button">New challenge ↻</button></div><div class="study-hours-panel"><div class="study-hours-head"><div><h4>⏱️ Daily study hours</h4><p class="muted">Log focused study time. Your graph builds day by day.</p></div><div class="study-hours-summary"><b id="studyHoursTotal">0h</b><small>this week</small></div></div><form id="studyHoursForm" class="study-hours-form"><label class="study-hours-field"><span>Date</span><input id="studyHoursDate" type="date" required></label><label class="study-hours-field"><span>Hours studied</span><input id="studyHoursValue" type="number" min="0" max="24" step="0.25" placeholder="e.g. 5.5" required></label><button class="btn primary" type="submit">＋ Save hours</button></form><div class="study-hours-chart-head"><b>This week · Monday to Sunday</b><span id="studyHoursAverage" class="tag">Avg 0h/day</span></div><div id="studyHoursChart" class="study-hours-chart" role="img" aria-label="Daily study hours over the last seven days"></div><p class="study-hours-note">Saving a date again replaces that day's hours. Records sync with your tracker account.</p></div></div></div>
 <div class="card"><h3>Daily lecture target</h3><div class="row"><b id="dailyLectureText">0 / 3 lectures completed today</b><span class="tag" id="dailyLecturePct">0%</span></div><div class="bar"><i id="dailyLectureBar" style="width:0%"></i></div><p class="muted">Three lectures is the daily target. No hourly timetable is imposed.</p></div>
 <div class="card"><h3>Revision setup</h3><p class="muted">No recurring revision schedule is configured yet. You can still log revision sessions whenever you actually complete them; nothing is auto-scheduled.</p></div><div class="card"><h3>Backlog clearance deadline</h3><div class="row"><b>31 December 2026</b><span class="tag">Month-end mission</span></div><p class="muted">Use Backlog Radar to list pending lectures, revision and practice. Clear each item and resolve it when finished.</p></div></section>
@@ -937,7 +1085,7 @@ function fillSelect(id){$(id).innerHTML=state.subjects.map(s=>'<option value="'+
 ["lectureSubject","taskSubject","revisionSubject","testSubject","backlogSubject","quickLectureSubject","chapterSubject","practiceSubject","noteSubject"].forEach(fillSelect);
 const dailyDateInputs=["lectureDate","taskDate","revisionDate","testDate","practiceDate"];dailyDateInputs.forEach(id=>$(id).value=today());$("backlogDate").value="2026-12-31";
 let observedDate=today(),midnightTimer=null;
-function updateDateLabels(){const d=new Date();$("date").textContent=d.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});const exam=state.settings.examDate||"2027-09-01",parts=exam.split("-").map(Number),examDay=new Date(parts[0],parts[1]-1,parts[2]),todayDay=new Date(d.getFullYear(),d.getMonth(),d.getDate()),days=Math.round((examDay-todayDay)/86400000),el=$("examCountdown");if(el)el.textContent=days>0?"EXAM IN "+days+" DAYS":days===0?"EXAM DAY!":"EXAM DATE PASSED"}
+function updateDateLabels(){const d=new Date();$("date").textContent=d.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});if($("quickTodayDate"))$("quickTodayDate").textContent=d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric"});const exam=state.settings.examDate||"2027-09-01",parts=exam.split("-").map(Number),examDay=new Date(parts[0],parts[1]-1,parts[2]),todayDay=new Date(d.getFullYear(),d.getMonth(),d.getDate()),days=Math.round((examDay-todayDay)/86400000),el=$("examCountdown");if(el)el.textContent=days>0?"EXAM IN "+days+" DAYS":days===0?"EXAM DAY!":"EXAM DATE PASSED"}
 function scheduleMidnightRefresh(){if(midnightTimer)clearTimeout(midnightTimer);const now=new Date(),next=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1,0,0,1);midnightTimer=setTimeout(()=>{refreshForDateChange();scheduleMidnightRefresh()},Math.max(1000,next-now))}
 function refreshForDateChange(){const current=today();if(current!==observedDate){dailyDateInputs.forEach(id=>{const el=$(id);if(el&&el.value===observedDate)el.value=current});observedDate=current;render()}else updateDateLabels()}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshForDateChange()});window.addEventListener("focus",refreshForDateChange);updateDateLabels();scheduleMidnightRefresh();
