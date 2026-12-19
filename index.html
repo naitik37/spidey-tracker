@@ -1682,11 +1682,15 @@ body.light-theme .page .head{border-color:#d8e2ed!important}
 </main></div><footer class="foot">SPIDEY TRACKER · BUILT FOR CONSISTENCY, NOT CRAMMING · 🕷️</footer></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
 <script>
-(()=>{/* Spidey launch scroll reset: open the home-screen shortcut at the top */
+(()=>{/* Spidey launch scroll reset: override late mobile/PWA scroll restoration on startup */
 if("scrollRestoration" in history)history.scrollRestoration="manual";
-const resetLaunchScroll=()=>{window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0};
-resetLaunchScroll();
-window.addEventListener("pageshow",()=>{resetLaunchScroll();requestAnimationFrame(resetLaunchScroll)},{once:true});
+document.documentElement.style.overflowAnchor="none";
+const resetLaunchScroll=()=>{if(location.hash)return;window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0};
+const scheduleLaunchScrollReset=()=>{resetLaunchScroll();requestAnimationFrame(resetLaunchScroll);[80,250,600,1100].forEach(delay=>setTimeout(resetLaunchScroll,delay))};
+scheduleLaunchScrollReset();
+window.addEventListener("DOMContentLoaded",scheduleLaunchScrollReset,{once:true});
+window.addEventListener("load",scheduleLaunchScrollReset,{once:true});
+window.addEventListener("pageshow",scheduleLaunchScrollReset);
 const $=id=>document.getElementById(id),today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")},uid=()=>Math.random().toString(36).slice(2,10),key="spideyTrackerV1";
 const SUPABASE_URL="https://igkbiyvfesjcmcgzfmuc.supabase.co",SUPABASE_KEY="sb_publishable_1ytZrdeppWcgGSPH4gzRLA_UgS6OxTp";
 let cloudClient=null,cloudUser=null,cloudTimer=null,cloudChannel=null,cloudBusy=false,cloudReady=false;
