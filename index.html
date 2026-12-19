@@ -1518,7 +1518,54 @@ body.light-theme .page .head h2{color:#1b2b40!important}
 
 
 /* Final mobile workspace access + cohesive light theme */
-/* Mobile workspace navigation restored to its earlier compact, scrollable style. */
+/* Actual mobile workspace restoration: compact horizontal, scrollable navigation */
+@media(max-width:700px){
+  .layout{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:10px!important;
+  }
+  .layout>.nav{order:0!important}
+  .layout>.quick-dock{order:1!important;width:100%!important}
+  .layout>main{order:2!important;width:100%!important}
+  .layout>.nav{
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    align-items:center!important;
+    gap:5px!important;
+    width:100%!important;
+    max-width:100%!important;
+    max-height:none!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    overscroll-behavior-x:contain!important;
+    scrollbar-width:thin!important;
+    white-space:nowrap!important;
+    position:relative!important;
+    padding:7px!important;
+    border-radius:13px!important;
+  }
+  .layout>.nav:before{display:none!important;content:none!important}
+  .layout>.nav button{
+    display:block!important;
+    flex:0 0 auto!important;
+    min-width:max-content!important;
+    min-height:38px!important;
+    padding:8px 11px!important;
+    white-space:nowrap!important;
+    overflow-wrap:normal!important;
+    text-align:center!important;
+    font-size:11px!important;
+    line-height:1.2!important;
+    transform:none!important;
+  }
+}
+@media(max-width:380px){
+  .layout>.nav{gap:4px!important;padding:6px!important}
+  .layout>.nav button{min-height:36px!important;padding:7px 9px!important;font-size:10px!important}
+}
 body.light-theme{
   color-scheme:light!important;
   --bg:#edf3f9!important;--panel:#ffffff!important;--panel2:#edf3f9!important;
