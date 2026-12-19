@@ -595,8 +595,6 @@ main>.page.active{animation:workspaceIn .18s ease-out}
 .quick-kicker{font-size:10px;letter-spacing:1.8px}
 .quick-today{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:7px 9px;font-size:11px}
 .quick-today b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.quick-toggle{border:1px solid #52718e;background:linear-gradient(110deg,#a92b45,#174f7d);color:#fff;border-radius:9px;padding:7px 10px;font:700 11px/1.2 system-ui, sans-serif;cursor:pointer;white-space:nowrap}
-.quick-toggle:hover{filter:brightness(1.22)}
 /* Restore vivid Spidey contrast in Workspace and Quick Log */
 .nav{background:linear-gradient(160deg,#101d32,#0b1729);border-color:#365477;box-shadow:0 12px 30px #0006}
 .nav button{color:#c0d2e9}
@@ -616,12 +614,6 @@ main>.page.active{animation:workspaceIn .18s ease-out}
 .quick-controls .btn{min-height:42px;padding:9px 13px;white-space:nowrap}
 .quick-log-list{grid-column:1/-1;margin-top:9px;max-height:58px;overflow:auto;scrollbar-width:thin}
 .quick-log-list .item{padding:6px 9px}
-.quick-dock.is-collapsed{grid-template-columns:minmax(0,1fr);padding:11px 16px}
-.quick-dock.is-collapsed .quick-title{width:100%}
-.quick-dock.is-collapsed .quick-title h3{font-size:15px}
-.quick-dock.is-collapsed .quick-title small{display:none}
-.quick-dock.is-collapsed .quick-body{display:none}
-.quick-dock.is-collapsed .quick-today{margin-left:auto}
 @media(min-width:981px){
  .wrap{max-width:1580px;padding-left:28px;padding-right:28px}
  .layout{grid-template-columns:232px minmax(0,1fr);gap:22px}
@@ -646,7 +638,6 @@ main>.page.active{animation:workspaceIn .18s ease-out}
  .quick-title h3{font-size:16px}
  .quick-title small{font-size:10px}
  .quick-today{max-width:48%;flex-direction:column;align-items:flex-end;gap:4px}
- .quick-toggle{padding:6px 8px;font-size:10px}
  .quick-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}
  .quick-controls select,.quick-controls input{grid-column:1/-1;min-height:42px}
  .quick-controls .btn{min-height:42px;padding:9px 7px;font-size:12px}
@@ -667,13 +658,44 @@ main>.page.active{animation:workspaceIn .18s ease-out}
 }
 body.light-theme .quick-dock{background:linear-gradient(112deg,#fff0f3 0%,#edf3fb 58%,#e7eff9 100%)!important;border-color:#d4aebd!important;box-shadow:0 9px 24px #25364b16!important}
 body.light-theme .quick-toggle{background:#e4edf8;color:#294761;border-color:#bfd0e3}
+
+/* Match the supplied mobile reference: rich crimson hero, midnight-blue surfaces, restrained red-blue Quick Log */
+.hero{background:linear-gradient(112deg,#8e2947 0%,#492541 43%,#173b5c 100%)!important;border-color:#81405b!important}
+.stat{background:linear-gradient(145deg,#172941 0%,#101d30 100%)!important;border-color:#294764!important}
+.quick-dock{background:linear-gradient(112deg,#172f4b 0%,#1b2b45 58%,#22243b 100%)!important;border:1px solid #385675!important;box-shadow:0 10px 28px #0008!important}
+.quick-kicker{color:#ff8192!important;text-shadow:none!important}
+.quick-title h3{color:#f2f6ff!important}
+.quick-title small{color:#a9bad1!important}
+.quick-today{color:#f0f5ff!important}
+.quick-controls select,.quick-controls input{background:#0b192b!important;border-color:#34516f!important;color:#f3f7ff!important}
+.quick-controls .btn.primary{background:linear-gradient(100deg,#c93650,#a92745)!important;border-color:#e34b64!important;box-shadow:0 4px 13px #c9365038!important}
+.quick-controls .btn:not(.primary){background:linear-gradient(100deg,#1a4f79,#236b9d)!important;border-color:#3d82b3!important;color:#f4f9ff!important}
+@media(max-width:700px){
+ .quick-dock{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;padding:15px!important;margin-bottom:14px!important}
+ .quick-title{display:flex!important;flex-direction:row!important;justify-content:space-between!important;align-items:flex-start!important;gap:10px!important}
+ .quick-title>div:first-child{flex:1 1 auto;min-width:0}
+ .quick-title h3{font-size:17px!important}
+ .quick-title small{max-width:220px;font-size:11px!important}
+ .quick-today{flex:0 0 auto;max-width:46%!important;align-items:flex-end!important;gap:6px!important}
+ .quick-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important}
+ .quick-controls select,.quick-controls input{grid-column:1/-1!important;width:100%;min-width:0}
+ .quick-controls .btn{min-width:0;width:100%;white-space:normal;padding:10px 8px!important}
+}
+@media(max-width:380px){
+ .quick-title{gap:6px!important}
+ .quick-title h3{font-size:15px!important}
+ .quick-title small{font-size:10px!important;max-width:170px}
+ .quick-today{max-width:44%!important}
+ .quick-today .tag{white-space:normal;text-align:right}
+ .quick-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+}
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><span class="tag" id="date"></span> <span class="tag" id="examCountdown">Calculating exam countdown…</span> <span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span> <span class="tag">DAILY GOAL · 3 LECTURES</span> <span class="tag" style="background:#214d42;color:#a7f3d0">UPDATED · 18 DEC 2026</span></section>
 <section class="stats"><div class="stat"><small>LECTURES COMPLETED</small><strong id="sLectures">0</strong><small id="sLectureSub">of 63 planned</small></div><div class="stat"><small>REVISION SESSIONS</small><strong id="sRevision">0</strong><small>Sessions logged</small></div><div class="stat"><small>TESTS COMPLETED</small><strong id="sTests">0</strong><small>Performance records</small></div><div class="stat"><small>OPEN BACKLOG</small><strong id="sBacklog">0</strong><small>Pending missions</small></div></section>
 <div class="layout"><nav class="nav" id="nav"><button class="active" data-page="overview">⌂ Overview</button><button data-page="lectures">▤ Lectures</button><button data-page="planner">☑ Mission planner</button><button data-page="revision">↻ Revision</button><button data-page="tests">★ Test centre</button><button data-page="backlog">⚑ Backlog radar</button><button data-page="analytics">◫ Analytics</button><button data-page="chapters">▦ Chapters</button><button data-page="calendar">▦ Calendar</button><button data-page="practice">✎ Practice</button><button data-page="notes">▤ Notes</button><button data-page="settings">⚙ Settings & backup</button></nav>
 <main>
-<div class="quick-dock card"><div class="quick-title"><div><span class="quick-kicker">⚡ QUICK LOG</span><h3>Lecture completed?</h3><small class="muted">Log it in one tap — available from every section.</small></div><div class="quick-today"><span class="tag" id="quickTodayDate"></span><b id="quickDockCount">0 / 3 today</b><button class="quick-toggle" id="quickDockToggle" type="button" aria-expanded="true" aria-controls="quickDockBody">⌄ Minimise</button></div></div><div class="quick-body" id="quickDockBody"><div class="quick-controls"><select id="quickLectureSubject" aria-label="Select subject"></select><input id="quickLectureTopic" aria-label="Lecture topic" placeholder="Lecture / topic (optional)"><button class="btn primary" id="quickLogLecture" type="button">＋ Log lecture</button><button class="btn" id="undoTodayLecture" type="button">Undo</button></div><div id="todayLectureLog" class="quick-log-list"></div></div></div>
+<div class="quick-dock card"><div class="quick-title"><div><span class="quick-kicker">⚡ QUICK LOG</span><h3>Lecture completed?</h3><small class="muted">Log it in one tap — available from every section.</small></div><div class="quick-today"><span class="tag" id="quickTodayDate"></span><b id="quickDockCount">0 / 3 today</b></div></div><div class="quick-body" id="quickDockBody"><div class="quick-controls"><select id="quickLectureSubject" aria-label="Select subject"></select><input id="quickLectureTopic" aria-label="Lecture topic" placeholder="Lecture / topic (optional)"><button class="btn primary" id="quickLogLecture" type="button">＋ Log lecture</button><button class="btn" id="undoTodayLecture" type="button">Undo</button></div><div id="todayLectureLog" class="quick-log-list"></div></div></div>
 <section class="page active" id="overview"><div class="head"><h2>Mission overview</h2><span class="tag" id="today"></span></div><div class="card"><div class="row"><b>Overall lecture completion</b><b id="overallPct">0%</b></div><div class="bar"><i id="overallBar" style="width:0%"></i></div><div class="row muted"><span id="overallDone">0 completed</span><span id="overallLeft">0 remaining</span></div></div><div class="grid"><div class="card"><h3>Subject command</h3><div id="homeSubjects"></div></div><div class="card"><h3>Today's missions</h3><div id="homeTasks"></div></div></div><div class="card"><h3>🕷️ Daily motivation for Naitik</h3><p id="dailyQuote" style="font-size:18px;font-weight:650;line-height:1.45">“Small progress, repeated daily, becomes extraordinary.”</p><p class="muted" id="quoteAuthor">— Your Spider-Man rule</p><button class="btn blue" id="dailyQuoteBtn" type="button">✦ Daily quote</button></div><div class="card"><h3>Spider identity & daily challenge</h3><div class="grid"><div><div class="row"><b id="spiderRank">Friendly Neighbourhood Student</b><span class="tag" id="xpCount">0 XP</span></div><div class="bar"><i id="xpBar" style="width:0%"></i></div><p class="muted" id="streakText">Your consistency streak will appear here.</p><button class="btn blue" id="dailyStreakBtn" type="button">🔥 Claim today's streak</button><p class="muted" id="dailyStreakHint" style="font-size:11px;margin:7px 0">Check in once each day to build your streak.</p><div id="achievementList" class="actions"></div></div><div><b>Today's web challenge</b><p id="challengeText" class="muted">Complete one meaningful study mission.</p><button class="btn blue" id="newChallenge" type="button">New challenge ↻</button></div><div class="study-hours-panel"><div class="study-hours-head"><div><h4>⏱️ Daily study hours</h4><p class="muted">Log focused study time. Your graph builds day by day.</p></div><div class="study-hours-summary"><b id="studyHoursTotal">0h</b><small>this week</small></div></div><form id="studyHoursForm" class="study-hours-form"><label class="study-hours-field"><span>Date</span><input id="studyHoursDate" type="date" required></label><label class="study-hours-field"><span>Hours studied</span><input id="studyHoursValue" type="number" min="0" max="24" step="0.25" placeholder="e.g. 5.5" required></label><button class="btn primary" type="submit">＋ Save hours</button></form><div class="study-hours-chart-head"><b>This week · Monday to Sunday</b><span id="studyHoursAverage" class="tag">Avg 0h/day</span></div><div id="studyHoursChart" class="study-hours-chart" role="img" aria-label="Daily study hours over the last seven days"></div><p class="study-hours-note">Saving a date again replaces that day's hours. Records sync with your tracker account.</p></div></div></div>
 <div class="card"><h3>Daily lecture target</h3><div class="row"><b id="dailyLectureText">0 / 3 lectures completed today</b><span class="tag" id="dailyLecturePct">0%</span></div><div class="bar"><i id="dailyLectureBar" style="width:0%"></i></div><p class="muted">Three lectures is the daily target. No hourly timetable is imposed.</p></div>
 <div class="card"><h3>Revision setup</h3><p class="muted">No recurring revision schedule is configured yet. You can still log revision sessions whenever you actually complete them; nothing is auto-scheduled.</p></div><div class="card"><h3>Backlog clearance deadline</h3><div class="row"><b>31 December 2026</b><span class="tag">Month-end mission</span></div><p class="muted">Use Backlog Radar to list pending lectures, revision and practice. Clear each item and resolve it when finished.</p></div></section>
@@ -797,7 +819,7 @@ $("cloudSignUp").addEventListener("click",async()=>{const email=$("cloudEmail").
 $("cloudSignOut").addEventListener("click",async()=>{if(cloudClient){const {error}=await cloudClient.auth.signOut();if(error)setCloudStatus(error.message,"warn")}});
 $("cloudSyncNow").addEventListener("click",pushCloudState);
 startCloud().catch(e=>setCloudStatus("Cloud setup error: "+(e.message||"Refresh and retry."),"warn"));
-const workspaceLayout=document.querySelector(".layout"),globalQuickLog=document.querySelector(".quick-dock");if(workspaceLayout&&globalQuickLog)workspaceLayout.before(globalQuickLog);const quickDock=document.querySelector(".quick-dock"),quickDockToggle=$("quickDockToggle");if(quickDock&&quickDockToggle){quickDockToggle.addEventListener("click",()=>{const collapsed=quickDock.classList.toggle("is-collapsed");quickDockToggle.setAttribute("aria-expanded",String(!collapsed));quickDockToggle.textContent=collapsed?"＋ Open Quick Log":"⌄ Minimise"})}const applyTheme=()=>{const light=state.settings.theme==="light";document.body.classList.toggle("light-theme",light);$("themeToggle").textContent=light?"🌙 Dark mode":"☀️ Light mode"};$("themeToggle").addEventListener("click",()=>{state.settings.theme=state.settings.theme==="light"?"dark":"light";applyTheme();save()});applyTheme();render();
+const workspaceLayout=document.querySelector(".layout"),globalQuickLog=document.querySelector(".quick-dock");if(workspaceLayout&&globalQuickLog)workspaceLayout.before(globalQuickLog);const applyTheme=()=>{const light=state.settings.theme==="light";document.body.classList.toggle("light-theme",light);$("themeToggle").textContent=light?"🌙 Dark mode":"☀️ Light mode"};$("themeToggle").addEventListener("click",()=>{state.settings.theme=state.settings.theme==="light"?"dark":"light";applyTheme();save()});applyTheme();render();
  scheduleMidnightRefresh();
 })();
 </script></body></html>
