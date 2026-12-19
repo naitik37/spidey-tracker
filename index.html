@@ -614,6 +614,216 @@ body.light-theme .top-actions .doubt-top-link{background:linear-gradient(110deg,
 body.light-theme .stat:after{background:#78a9c0!important}
 body.light-theme .stat:nth-child(3):after{background:#55927e!important}
 
+
+/* =========================================================
+   SPIDEY TRACKER — DIRECTION A: MINIMAL PREMIUM
+   A restrained graphite / slate / cool-silver design system.
+   The existing hero artwork and all application behaviour stay intact.
+   ========================================================= */
+:root{
+  color-scheme:dark;
+  --bg:#111820;--panel:#1b252f;--panel2:#222e39;--line:#34424e;
+  --txt:#e9eef1;--muted:#a1adb5;--red:#7895a4;--blue:#8aa6b4;
+  --green:#79aa9b;--amber:#c2a879;
+}
+html{scroll-behavior:smooth}
+body{
+  background:#111820!important;
+  background-image:radial-gradient(ellipse at 12% 0%,#34465330,transparent 38%),radial-gradient(ellipse at 95% 12%,#263c4430,transparent 32%)!important;
+  color:var(--txt)!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:0;
+}
+.wrap{max-width:1680px;padding:26px 34px 42px}
+.top{border-bottom:1px solid #34424e!important;padding:8px 0 17px;margin-bottom:16px}
+.brand{gap:13px}
+.logo{background:linear-gradient(145deg,#526b79,#354b59)!important;box-shadow:none!important;border:1px solid #70859055}
+.brand h1{color:#edf2f4!important;letter-spacing:2px;font-weight:780}
+.brand small{color:#a5b2b9!important;letter-spacing:1.1px}
+.top-actions{gap:8px}
+.top-actions .btn,.top-actions button{border-radius:10px!important;box-shadow:none!important}
+.cloud-panel{
+  background:#1a252e!important;border:1px solid #35434e!important;
+  border-radius:14px!important;box-shadow:0 5px 18px #0002!important;
+}
+.cloud-panel,.cloud-panel *{text-shadow:none}
+.cloud-user{color:#c0cbd1!important}
+.layout{grid-template-columns:232px minmax(0,1fr);gap:22px}
+.nav{
+  background:#18222b!important;border:1px solid #34424d!important;
+  border-radius:14px!important;padding:10px!important;gap:4px!important;
+  box-shadow:0 7px 22px #0002!important;
+}
+.nav:before{color:#8999a3!important;letter-spacing:1.7px}
+.nav button{
+  color:#b1bdc4!important;background:transparent!important;border:1px solid transparent!important;
+  border-radius:9px!important;padding:11px 12px!important;font-weight:590!important;
+  transition:background .16s,border-color .16s,color .16s!important;
+}
+.nav button.active{
+  color:#f4f7f8!important;background:#30414d!important;
+  border-color:#536875!important;box-shadow:inset 3px 0 #91aab7!important;
+  transform:none!important;
+}
+.nav button:hover:not(.active){background:#26343e!important;color:#f1f5f6!important;transform:none!important}
+main{min-width:0}
+.page .head{border-bottom:1px solid #34424e!important}
+.head h2{color:#edf2f4!important;font-weight:760;letter-spacing:-.5px}
+.card,.stat{
+  background:#1b252f!important;border:1px solid #34424e!important;
+  border-radius:14px!important;box-shadow:0 5px 18px #0002!important;
+  color:#e9eef1!important;
+}
+.card{padding:20px!important;transition:border-color .16s ease!important}
+.card:hover{border-color:#50616d!important;transform:none!important}
+.card h3{color:#e9eef1!important;font-weight:690!important}
+.stat{position:relative;overflow:hidden;padding:18px!important}
+.stat:after{width:3px!important;background:#819ba9!important;opacity:.8}
+.stat:nth-child(2):after,.stat:nth-child(3):after,.stat:nth-child(4):after{background:#819ba9!important}
+.stat small{color:#a8b5bd!important;letter-spacing:1px}
+.stat strong{color:#f0f4f5!important;font-weight:760!important}
+.grid{gap:13px}
+.item{
+  background:#202c36!important;border:1px solid #394954!important;
+  border-radius:10px!important;color:#e5ecef!important;
+}
+.item small{color:#a7b4bc!important}
+.btn{
+  background:#27343e!important;border:1px solid #43535e!important;
+  color:#e8eef1!important;border-radius:9px!important;
+  box-shadow:none!important;font-weight:620!important;transform:none!important;
+}
+.btn:hover{background:#344550!important;border-color:#627783!important;filter:none!important;box-shadow:none!important;transform:none!important}
+.btn.primary,.btn.blue{
+  background:#526f7d!important;border-color:#6d8794!important;color:#fff!important;
+  box-shadow:none!important;
+}
+.btn.primary:hover,.btn.blue:hover{background:#617f8d!important}
+.tag{background:#2b3a44!important;color:#c6d4da!important;border:1px solid #3c4c56!important;border-radius:6px!important}
+.bar{background:#303e48!important;border-radius:20px!important}
+.bar i{background:linear-gradient(90deg,#829eac,#82aa9b)!important;border-radius:20px!important}
+.field label,.study-hours-field span{color:#aebbc2!important}
+.field input,.field select,.field textarea,
+.quick-controls input,.quick-controls select,.cloud-fields input,
+.study-hours-field input{
+  background:#131d25!important;color:#edf2f4!important;
+  border:1px solid #3b4b56!important;border-radius:9px!important;
+}
+.field input:focus,.field select:focus,.field textarea:focus,
+.quick-controls input:focus,.quick-controls select:focus{
+  outline:2px solid #7895a455!important;border-color:#829eac!important;
+}
+.empty{background:#17222b!important;border-color:#465660!important;color:#aebbc2!important}
+.note{background:#302d25!important;color:#e0d4b8!important;border-left-color:#b79c6d!important}
+.quick-dock{
+  background:#1d2933!important;border:1px solid #43535e!important;
+  border-radius:14px!important;box-shadow:0 7px 22px #0003!important;
+  backdrop-filter:none!important;
+}
+.quick-kicker{color:#9bb0bb!important}
+.quick-title h3{color:#f0f4f5!important}
+.quick-controls select,.quick-controls input{background:#131d25!important}
+.quick-log-list .item{background:#25333d!important}
+.study-hours-panel{background:#202c35!important;border-color:#3a4b55!important;border-radius:12px!important}
+.study-hours-bar-wrap{background:#34434d!important}
+.study-hours-bar{background:linear-gradient(180deg,#91aeba,#759f91)!important}
+.cloud-status.good{color:#8cc5ad!important}
+.cloud-status.warn{color:#d5b77e!important}
+th{background:#293741!important;color:#dce5e9!important}
+td{border-color:#34434d!important}
+.foot{color:#87969f!important}
+/* Keep the established hero composition; only harmonise its text rendering. */
+.hero{box-shadow:0 10px 28px #0002!important}
+.hero:after{opacity:.7}
+
+/* Light mode: warm porcelain, stone and slate — not stark white. */
+body.light-theme{
+  color-scheme:light;
+  --bg:#f0f1ee;--panel:#fbfcfa;--panel2:#f1f3f0;--line:#d9dfdc;
+  --txt:#27343b;--muted:#68777e;--red:#526f7d;--blue:#587f91;
+  --green:#4d8372;--amber:#92764b;
+  background:#f0f1ee!important;
+  background-image:radial-gradient(ellipse at 10% 0%,#dce5e3 0,transparent 40%),radial-gradient(ellipse at 95% 12%,#e2e7e5 0,transparent 34%)!important;
+  color:#27343b!important;
+}
+body.light-theme .top{border-color:#d8dfdc!important}
+body.light-theme .brand h1{color:#27343b!important}
+body.light-theme .brand small{color:#718087!important}
+body.light-theme .logo{background:linear-gradient(145deg,#6b8793,#4c6571)!important;border-color:#9aadb3!important}
+body.light-theme .cloud-panel{background:#fbfcfa!important;border-color:#d8dfdc!important;box-shadow:0 4px 16px #34444b0c!important;color:#27343b!important}
+body.light-theme .cloud-panel *{color:inherit}
+body.light-theme .cloud-user,body.light-theme .cloud-status{color:#65757c!important}
+body.light-theme .nav{background:#fbfcfa!important;border-color:#d9dfdc!important;box-shadow:0 5px 17px #34444b0c!important}
+body.light-theme .nav:before{color:#849197!important}
+body.light-theme .nav button{color:#596970!important}
+body.light-theme .nav button.active{background:#e5ebea!important;border-color:#cbd7d5!important;color:#263b43!important;box-shadow:inset 3px 0 #6e8995!important}
+body.light-theme .nav button:hover:not(.active){background:#edf1ef!important;color:#2d4148!important}
+body.light-theme .head h2{color:#27343b!important}
+body.light-theme .page .head{border-color:#d9dfdc!important}
+body.light-theme .card,body.light-theme .stat{
+  background:#fbfcfa!important;border-color:#d9dfdc!important;
+  color:#27343b!important;box-shadow:0 4px 16px #34444b0c!important;
+}
+body.light-theme .card h3,body.light-theme .stat strong{color:#27343b!important}
+body.light-theme .stat small{color:#718087!important}
+body.light-theme .stat:after,body.light-theme .stat:nth-child(n):after{background:#7894a0!important}
+body.light-theme .item{background:#f2f4f1!important;border-color:#dce2df!important;color:#2b3940!important}
+body.light-theme .item small{color:#718087!important}
+body.light-theme .btn{background:#edf1ef!important;border-color:#d2dbd8!important;color:#34464e!important}
+body.light-theme .btn:hover{background:#e3eae7!important;border-color:#bdcbc7!important}
+body.light-theme .btn.primary,body.light-theme .btn.blue{background:#526f7d!important;border-color:#526f7d!important;color:#fff!important}
+body.light-theme .tag{background:#e8eeeb!important;border-color:#d6dfdb!important;color:#526b74!important}
+body.light-theme .bar{background:#e1e7e3!important}
+body.light-theme .bar i{background:linear-gradient(90deg,#7898a5,#75a18f)!important}
+body.light-theme .field label,body.light-theme .study-hours-field span{color:#68777e!important}
+body.light-theme .field input,body.light-theme .field select,body.light-theme .field textarea,
+body.light-theme .quick-controls input,body.light-theme .quick-controls select,
+body.light-theme .cloud-fields input,body.light-theme .study-hours-field input{
+  background:#fff!important;color:#27343b!important;border-color:#d5ddda!important;
+}
+body.light-theme .empty{background:#f6f8f5!important;border-color:#cbd6d1!important;color:#718087!important}
+body.light-theme .note{background:#f4f0e6!important;color:#66583d!important;border-left-color:#ad9567!important}
+body.light-theme .quick-dock{background:#fbfcfa!important;border-color:#d6dfdc!important;box-shadow:0 5px 17px #34444b10!important}
+body.light-theme .quick-title h3{color:#27343b!important}
+body.light-theme .quick-kicker{color:#617d89!important}
+body.light-theme .quick-log-list .item{background:#f0f3f0!important}
+body.light-theme .study-hours-panel{background:#f1f4f1!important;border-color:#d8dfdc!important}
+body.light-theme .study-hours-bar-wrap{background:#dfe6e2!important}
+body.light-theme .study-hours-bar{background:linear-gradient(180deg,#7898a5,#75a18f)!important}
+body.light-theme th{background:#e9eeeb!important;color:#46575e!important}
+body.light-theme td{border-color:#e0e5e2!important;color:#34444b!important}
+body.light-theme .foot{color:#879399!important}
+/* Keep existing Spider-Man hero as the single expressive brand moment. */
+@media(min-width:981px){
+  .wrap{max-width:1680px;padding:26px 34px 42px}
+  .layout{grid-template-columns:232px minmax(0,1fr);gap:22px}
+}
+@media(max-width:980px){
+  .wrap{padding:18px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:12px}
+  .nav{position:sticky;top:0;z-index:15;max-height:34vh;overflow:auto}
+}
+@media(max-width:700px){
+  .wrap{padding:10px}
+  .top{gap:8px}
+  .brand{min-width:0}
+  .brand h1{font-size:16px;letter-spacing:1.2px}
+  .top-actions{gap:5px;flex-wrap:wrap;justify-content:flex-end}
+  .top-actions .btn,.top-actions button{padding:8px 9px!important;font-size:11px!important}
+  .nav{background:#18222bf2!important;border-color:#34424e!important}
+  .nav button{padding:9px 4px!important;font-size:11px!important}
+  .quick-dock{padding:13px!important}
+  .card{padding:14px!important}
+}
+@media(max-width:430px){
+  .top{align-items:flex-start}
+  .brand h1{font-size:14px}
+  .brand small{font-size:9px}
+  .top-actions{max-width:58%}
+  .top-actions .btn,.top-actions button{white-space:normal;min-width:0}
+  .hero{padding:19px!important}
+}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><span class="tag" id="date"></span> <span class="tag" id="examCountdown">Calculating exam countdown…</span> <span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span> <span class="tag">DAILY GOAL · 3 LECTURES</span> <span class="tag" style="background:#214d42;color:#a7f3d0">UPDATED · 18 DEC 2026</span></section>
