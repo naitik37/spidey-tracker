@@ -1682,7 +1682,12 @@ body.light-theme .page .head{border-color:#d8e2ed!important}
 </main></div><footer class="foot">SPIDEY TRACKER · BUILT FOR CONSISTENCY, NOT CRAMMING · 🕷️</footer></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
 <script>
-(()=>{const $=id=>document.getElementById(id),today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")},uid=()=>Math.random().toString(36).slice(2,10),key="spideyTrackerV1";
+(()=>{/* Spidey launch scroll reset: open the home-screen shortcut at the top */
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+const resetLaunchScroll=()=>{window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0};
+resetLaunchScroll();
+window.addEventListener("pageshow",()=>{resetLaunchScroll();requestAnimationFrame(resetLaunchScroll)},{once:true});
+const $=id=>document.getElementById(id),today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")},uid=()=>Math.random().toString(36).slice(2,10),key="spideyTrackerV1";
 const SUPABASE_URL="https://igkbiyvfesjcmcgzfmuc.supabase.co",SUPABASE_KEY="sb_publishable_1ytZrdeppWcgGSPH4gzRLA_UgS6OxTp";
 let cloudClient=null,cloudUser=null,cloudTimer=null,cloudChannel=null,cloudBusy=false,cloudReady=false;
 const names=[["aa","Advanced Accounting","Group I"],["law","Corporate & Other Laws","Group I"],["dt","Direct Taxation","Group I"],["idt","Indirect Taxation","Group I"],["cost","Cost & Management Accounting","Group II"],["audit","Auditing & Ethics","Group II"],["fm","Financial Management & Strategic Management","Group II"]];const teachers={aa:"Aakash Kandoi Sir",law:"Shubham Singhal Sir",dt:"Bhanwar Borana Sir",idt:"Amit Mahajan Sir",cost:"Faculty to be added",audit:"Faculty to be added",fm:"Faculty to be added"};
