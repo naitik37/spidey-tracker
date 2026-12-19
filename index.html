@@ -574,6 +574,46 @@ body.light-theme .page .head{border-color:#dedbd3!important}
  .quick-dock{box-shadow:0 5px 15px #02071135!important}
 }
 
+
+/* SPIDEY PALETTE v4 — Midnight blue, silver and teal; red removed as dominant accent */
+:root{
+ --bg:#091421;--panel:#132235;--panel2:#1b3045;--line:#30475c;
+ --txt:#edf4f8;--muted:#a3b4c2;--red:#6e91aa;--blue:#78b6d0;
+ --green:#68c3a5;--amber:#d4b77b;
+}
+body{background-image:radial-gradient(ellipse at 12% 0%,#244b6338,transparent 38%),radial-gradient(ellipse at 95% 15%,#27665a20,transparent 30%)!important}
+.top{background:linear-gradient(110deg,#142538,#1b3347 72%,#203b42)!important;border-color:#3b566b!important}
+.logo{background:linear-gradient(145deg,#426d88,#294b66)!important;box-shadow:0 6px 18px #315d7840!important}
+.hero{background:linear-gradient(112deg,#244c67 0%,#263d52 48%,#1d4a4a 100%)!important;border-color:#45677b!important}
+.nav button.active{background:linear-gradient(110deg,#315d79,#294c65)!important;border-color:#5b8298!important;box-shadow:0 4px 13px #315d7933!important}
+.btn.primary{background:linear-gradient(110deg,#3c718d,#315d79)!important;border-color:#57839b!important;box-shadow:0 4px 13px #315d7930!important}
+.btn.blue{background:linear-gradient(110deg,#316d72,#285a61)!important;border-color:#4b8584!important}
+.stat:nth-child(2):after,.stat:nth-child(4):after{background:#78b6d0!important}
+.stat:nth-child(3):after{background:#68c3a5!important}
+.quick-dock{background:linear-gradient(110deg,#1b354a,#1a3042 72%,#1e4143)!important;border-color:#45677a!important}
+.cloud-panel{background:linear-gradient(110deg,#1b354a,#1b3040 72%,#1e4143)!important;border-color:#45677a!important}
+.bar i{background:linear-gradient(90deg,#78b6d0,#68c3a5)!important}
+.tag{background:#29465b!important;color:#d0e6ef!important}
+body.light-theme{
+ --bg:#f1f4f2;--panel:#fff;--panel2:#edf2f1;--line:#d8e1df;
+ --txt:#263943;--muted:#687b82;--red:#426d88;--blue:#527f98;
+ --green:#397f6c;--amber:#95794c;
+ background-image:radial-gradient(ellipse at 10% 0%,#dce9e7 0,transparent 38%),radial-gradient(ellipse at 100% 22%,#e3edf0 0,transparent 30%)!important
+}
+body.light-theme .top{background:linear-gradient(110deg,#fff,#f1f6f5 72%,#eaf2f1)!important;border-color:#d8e1df!important}
+body.light-theme .logo{background:linear-gradient(145deg,#527f98,#365d75)!important}
+body.light-theme .hero{background:linear-gradient(112deg,#244c67 0%,#263d52 48%,#1d4a4a 100%)!important;border-color:#45677b!important}
+body.light-theme .nav button.active{background:linear-gradient(110deg,#426f88,#315a72)!important;border-color:#527f98!important}
+body.light-theme .btn.primary{background:linear-gradient(110deg,#426f88,#315a72)!important;border-color:#527f98!important}
+body.light-theme .btn.blue{background:linear-gradient(110deg,#397b78,#2e6664)!important;border-color:#4c8984!important}
+body.light-theme .quick-dock{background:linear-gradient(110deg,#fdfefe,#edf4f4 72%,#e8f1ef)!important;border-color:#d4e0df!important}
+body.light-theme .cloud-panel{background:linear-gradient(110deg,#fdfefe,#edf4f4 72%,#e8f1ef)!important;border-color:#d4e0df!important}
+body.light-theme .tag{background:#e4eeed!important;color:#426674!important}
+body.light-theme .bar i{background:linear-gradient(90deg,#527f98,#55927e)!important}
+body.light-theme .top-actions .doubt-top-link{background:linear-gradient(110deg,#426f88,#315a72)!important;color:#fff!important;border-color:#527f98!important}
+body.light-theme .stat:after{background:#78a9c0!important}
+body.light-theme .stat:nth-child(3):after{background:#55927e!important}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><span class="tag" id="date"></span> <span class="tag" id="examCountdown">Calculating exam countdown…</span> <span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span> <span class="tag">DAILY GOAL · 3 LECTURES</span> <span class="tag" style="background:#214d42;color:#a7f3d0">UPDATED · 18 DEC 2026</span></section>
