@@ -1516,6 +1516,83 @@ body.light-theme .cloud-status{color:#63758b!important}
 body.light-theme .page .head{border-color:#d8e2ed!important}
 body.light-theme .page .head h2{color:#1b2b40!important}
 
+
+/* Final mobile workspace access + cohesive light theme */
+@media(max-width:700px){
+  .layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:start!important;gap:10px!important}
+  .layout>.nav{position:sticky!important;top:5px!important;z-index:100!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;width:100%!important;max-height:none!important;overflow:visible!important;padding:7px!important}
+  .layout>.nav button{min-width:0!important;width:100%!important;min-height:38px!important;padding:8px 4px!important;white-space:normal!important;text-align:center!important;line-height:1.2!important;font-size:11px!important;overflow-wrap:anywhere!important}
+  .layout>.quick-dock{grid-row:auto!important;width:100%!important}
+  .layout>main{min-width:0!important;width:100%!important}
+}
+body.light-theme{
+  color-scheme:light!important;
+  --bg:#edf3f9!important;--panel:#ffffff!important;--panel2:#edf3f9!important;
+  --line:#d4dfeb!important;--txt:#1d3048!important;--muted:#60748b!important;
+  background:radial-gradient(ellipse at 5% 0%,#fce9ee 0,transparent 34%),radial-gradient(ellipse at 95% 8%,#e0efff 0,transparent 38%),#edf3f9!important;
+  color:#1d3048!important;
+}
+body.light-theme .wrap{color:#1d3048!important}
+body.light-theme header.top{
+  background:linear-gradient(108deg,#fff 0%,#fff0f3 36%,#f0eaf4 66%,#e8f2fc 100%)!important;
+  border-color:#d9c4d0!important;box-shadow:0 8px 24px rgba(43,66,94,.09)!important
+}
+body.light-theme header.top .brand h1,body.light-theme header.top .brand small{color:#203750!important;text-shadow:none!important}
+body.light-theme .hero{
+  background:linear-gradient(112deg,#d94b65 0%,#a64b6b 34%,#71617f 66%,#477ca5 100%)!important;
+  border:1px solid #d59aaa!important;color:#fff!important;
+  box-shadow:0 9px 24px rgba(50,65,90,.12)!important
+}
+body.light-theme .hero h2,body.light-theme .hero p,body.light-theme .hero small{color:#fff!important}
+body.light-theme .stat,body.light-theme .card{
+  background:linear-gradient(145deg,#fff 0%,#f8fafd 100%)!important;
+  border:1px solid #d8e2ed!important;color:#20344c!important;
+  box-shadow:0 6px 18px rgba(44,67,94,.055)!important
+}
+body.light-theme .card h3,body.light-theme .head h2,body.light-theme .stat strong,
+body.light-theme .row b,body.light-theme label,body.light-theme .study-hours-field span{color:#20344c!important}
+body.light-theme .muted,body.light-theme .stat small,body.light-theme .cloud-user,
+body.light-theme .cloud-status,body.light-theme .study-hours-note{color:#60748b!important}
+body.light-theme .nav{
+  background:linear-gradient(145deg,#fff,#f0f5fa)!important;
+  border:1px solid #d3dfeb!important;box-shadow:0 6px 18px rgba(44,67,94,.08)!important
+}
+body.light-theme .nav button{color:#526981!important;border-color:transparent!important}
+body.light-theme .nav button.active{background:linear-gradient(105deg,#d9435f,#a83255 58%,#356b98)!important;color:#fff!important;border-color:#d9435f!important}
+body.light-theme .nav button:hover:not(.active){background:#e7eff7!important;color:#203b58!important}
+body.light-theme .quick-dock{
+  background:linear-gradient(108deg,#fff0f3 0%,#f1edf5 52%,#eaf2fb 100%)!important;
+  border:1px solid #d8c4d1!important;box-shadow:0 7px 20px rgba(44,67,94,.08)!important;color:#20344c!important
+}
+body.light-theme .quick-dock h3,body.light-theme .quick-dock b{color:#20344c!important}
+body.light-theme .quick-kicker{color:#bf3654!important}
+body.light-theme input,body.light-theme select,body.light-theme textarea,
+body.light-theme .quick-controls select,body.light-theme .quick-controls input,
+body.light-theme .field input,body.light-theme .field select,body.light-theme .field textarea,
+body.light-theme .cloud-fields input,body.light-theme .study-hours-field input{
+  background:#fff!important;color:#20344c!important;border:1px solid #cbd8e6!important
+}
+body.light-theme input::placeholder,body.light-theme textarea::placeholder{color:#8190a2!important;opacity:1}
+body.light-theme select option{background:#fff!important;color:#20344c!important}
+body.light-theme .btn{background:linear-gradient(180deg,#fff,#edf3f9)!important;color:#29445f!important;border:1px solid #cbd8e6!important}
+body.light-theme .btn.primary{background:linear-gradient(105deg,#dc405d,#ad2e50)!important;color:#fff!important;border-color:#d9435f!important}
+body.light-theme .btn.blue{background:linear-gradient(105deg,#3188bd,#245f91)!important;color:#fff!important;border-color:#347eae!important}
+body.light-theme .tag{background:#e7f0f8!important;color:#315a7b!important;border:1px solid #d2e0ec!important}
+body.light-theme .item{background:linear-gradient(120deg,#f8fbfe,#edf3f9)!important;border-color:#d7e1eb!important;color:#263d56!important}
+body.light-theme .bar{background:#e0e8f1!important}
+body.light-theme .bar i{background:linear-gradient(90deg,#318ac4,#2aa783)!important}
+body.light-theme table{color:#243a53!important}
+body.light-theme th{background:#eaf1f8!important;color:#405a73!important}
+body.light-theme td{border-color:#e0e7ef!important}
+body.light-theme .cloud-panel{
+  background:linear-gradient(110deg,#fff 0%,#f0f5fb 68%,#fff0f3 100%)!important;
+  border:1px solid #d5dfeb!important;color:#20344c!important;
+  box-shadow:0 7px 20px rgba(44,67,94,.07)!important
+}
+body.light-theme .cloud-panel b,body.light-theme .cloud-panel strong{color:#20344c!important}
+body.light-theme #cloudResetPanel{background:#f3f7fb!important;border-color:#d3dfeb!important}
+body.light-theme .page .head{border-color:#d8e2ed!important}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
 <section class="cloud-panel" id="cloudPanel" aria-label="Cloud sync"><div class="cloud-head"><div><b>☁️ Multi-device cloud sync</b><div class="cloud-user" id="cloudUser">Sign in to sync your tracker between laptop and phone.</div></div><span class="tag" id="cloudBadge">LOCAL ONLY</span></div><div class="cloud-fields" id="cloudAuthFields"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (minimum 8 characters)" aria-label="Password"><button class="btn primary" id="cloudSignIn" type="button">Sign in</button><button class="btn" id="cloudSignUp" type="button">Create account</button><button class="btn" id="cloudForgot" type="button">Forgot password?</button></div><div id="cloudResetPanel" style="display:none;margin-top:12px;padding:13px;border:1px solid #405875;border-radius:12px;background:#0d1929"><b id="cloudResetTitle">Reset your password</b><p class="muted" id="cloudResetHelp" style="font-size:12px;margin:5px 0 10px">Enter your account email and we’ll send a secure reset link.</p><div id="cloudResetRequest"><button class="btn blue" id="cloudSendReset" type="button">Send reset link</button><button class="btn" id="cloudCancelReset" type="button">Cancel</button></div><div id="cloudResetUpdate" style="display:none"><input id="cloudNewPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" aria-label="New password" style="width:100%;padding:10px;margin:5px 0;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><input id="cloudConfirmPassword" type="password" autocomplete="new-password" placeholder="Confirm new password" aria-label="Confirm new password" style="width:100%;padding:10px;margin:5px 0 10px;background:#0b1728;color:var(--txt);border:1px solid var(--line);border-radius:8px"><button class="btn primary" id="cloudSavePassword" type="button">Save new password</button></div></div><div class="cloud-head" id="cloudSignedIn" style="display:none;margin-top:10px"><span class="cloud-status" id="cloudAccountStatus">Your tracker is connected.</span><div class="actions"><button class="btn blue" id="cloudSyncNow" type="button">Sync now</button><button class="btn" id="cloudSignOut" type="button">Sign out</button></div></div><div class="cloud-status" id="cloudStatus" role="status">Your existing browser data stays safe. Sign in to back it up securely and access it on another device.</div></section><section class="hero"><small>YOUR PERSONAL STUDY OPERATIONS CENTRE</small><h2>Welcome back, Naitik.<br>Great power. Greater discipline.</h2><p>Your September 2027 both-groups mission board. Track three daily lectures, recover backlog and build consistency without an hour-by-hour timetable.</p><div class="hero-meta"><span class="tag today-date" id="date"></span><span class="tag" id="examCountdown">Calculating exam countdown…</span><span class="tag">EXAM · 01 SEP 2027 · BOTH GROUPS</span><span class="tag">DAILY GOAL · 3 LECTURES</span></div></section>
@@ -1646,7 +1723,7 @@ $("cloudSignUp").addEventListener("click",async()=>{const email=$("cloudEmail").
 $("cloudSignOut").addEventListener("click",async()=>{if(cloudClient){const {error}=await cloudClient.auth.signOut();if(error)setCloudStatus(error.message,"warn")}});
 $("cloudSyncNow").addEventListener("click",pushCloudState);
 startCloud().catch(e=>setCloudStatus("Cloud setup error: "+(e.message||"Refresh and retry."),"warn"));
-const workspaceLayout=document.querySelector(".layout"),globalQuickLog=document.querySelector(".quick-dock"),workspaceMain=workspaceLayout?.querySelector("main"),mobileWorkspaceQuery=window.matchMedia("(max-width:700px)");const placeQuickLog=()=>{if(!workspaceLayout||!globalQuickLog||!workspaceMain)return;if(mobileWorkspaceQuery.matches){workspaceLayout.insertBefore(globalQuickLog,workspaceMain)}else{workspaceLayout.before(globalQuickLog)}};placeQuickLog();mobileWorkspaceQuery.addEventListener?.("change",placeQuickLog);const applyTheme=()=>{const light=state.settings.theme==="light";document.body.classList.toggle("light-theme",light);$("themeToggle").textContent=light?"🌙 Dark mode":"☀️ Light mode"};$("themeToggle").addEventListener("click",()=>{state.settings.theme=state.settings.theme==="light"?"dark":"light";applyTheme();save()});applyTheme();render();
+const workspaceLayout=document.querySelector(".layout"),globalQuickLog=document.querySelector(".quick-dock"),workspaceMain=workspaceLayout?.querySelector("main"),mobileWorkspaceQuery=window.matchMedia("(max-width:700px)"),cloudPanel=document.querySelector("#cloudPanel"),overviewPage=document.querySelector("#overview");if(cloudPanel&&overviewPage)overviewPage.appendChild(cloudPanel);const placeQuickLog=()=>{if(!workspaceLayout||!globalQuickLog||!workspaceMain)return;if(mobileWorkspaceQuery.matches){workspaceLayout.insertBefore(globalQuickLog,workspaceMain)}else{workspaceLayout.before(globalQuickLog)}};placeQuickLog();mobileWorkspaceQuery.addEventListener?.("change",placeQuickLog);const applyTheme=()=>{const light=state.settings.theme==="light";document.body.classList.toggle("light-theme",light);$("themeToggle").textContent=light?"🌙 Dark mode":"☀️ Light mode"};$("themeToggle").addEventListener("click",()=>{state.settings.theme=state.settings.theme==="light"?"dark":"light";applyTheme();save()});applyTheme();render();
  scheduleMidnightRefresh();
 })();
 </script></body></html>
