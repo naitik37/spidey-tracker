@@ -730,43 +730,44 @@ body.light-theme .hero{background:linear-gradient(108deg,#c93655 0%,#98415f 32%,
 @media(max-width:700px){.hero-meta{gap:7px;margin-top:14px}.hero-meta .tag{font-size:11px;padding:7px 9px}}
 @media(max-width:390px){.hero-meta{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}.hero-meta .tag{width:100%;justify-content:flex-start;text-align:left}}
 
-/* Refined responsive masthead: stronger hierarchy, cleaner controls, no clipped labels */
+/* Glass-and-crimson masthead refinement */
 header.top{
-  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;
-  gap:18px;padding:15px 17px;margin:0 0 16px;border:1px solid #3a4964;border-radius:18px;
-  background:linear-gradient(105deg,#111d30f2 0%,#17243bf2 58%,#292039f2 100%);
-  box-shadow:0 10px 28px #0003,inset 0 1px 0 #ffffff0c
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:18px;
+  padding:15px 17px;margin:0 0 16px;border:1px solid #ff65784a;border-radius:19px;
+  background:linear-gradient(110deg,rgba(24,25,43,.78) 0%,rgba(31,35,58,.72) 55%,rgba(25,43,68,.76) 100%);
+  -webkit-backdrop-filter:blur(18px) saturate(145%);backdrop-filter:blur(18px) saturate(145%);
+  box-shadow:0 12px 34px #0005,0 0 24px #f02d4a20,inset 0 1px 0 #ffffff20
 }
-header.top:after{content:"";position:absolute;left:16px;right:16px;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,#ff5269 0%,#d52f55 34%,#75446f 67%,#4b9de3 100%);pointer-events:none}
+header.top:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(115deg,#ff526b 0%,#f12d4d 28%,#9a3d68 58%,#4b9de3 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.8}
+header.top:after{content:"";position:absolute;left:16px;right:16px;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,#ff5269,#ff2448 32%,#c13c70 64%,#4b9de3);box-shadow:0 0 12px #ff315b99;pointer-events:none}
 header.top .brand{min-width:0;gap:13px}
-header.top .logo{flex:0 0 auto;width:52px;height:52px;display:grid;place-items:center;padding:0;border:1px solid #ff84934d;border-radius:15px;font-size:29px}
-header.top .brand h1{font-size:20px;line-height:1.15;letter-spacing:2.2px;color:#fff}
-header.top .brand small{display:block;margin-top:5px;font-size:10px;font-weight:750;letter-spacing:1.35px;color:#b8c9df}
+header.top .logo{flex:0 0 auto;width:52px;height:52px;display:grid;place-items:center;padding:0;border:1px solid #ff8395a6;border-radius:15px;font-size:29px;background:linear-gradient(145deg,#ff465f 0%,#e51f45 52%,#92264f 100%);box-shadow:0 0 0 1px #ff526944,0 0 19px #ff294d80,0 7px 20px #0005,inset 0 1px 0 #ffffff45}
+header.top .brand h1{font-size:20px;line-height:1.15;letter-spacing:2.2px;color:#fff;text-shadow:0 1px 12px #ffffff20}
+header.top .brand small{display:block;margin-top:5px;font-size:10px;font-weight:750;letter-spacing:1.35px;color:#c5d4e8}
 header.top .top-actions{min-width:0;display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
-header.top .top-actions .btn{min-height:40px;padding:9px 12px;border-radius:11px;font-size:12px;font-weight:750;white-space:nowrap}
-header.top .top-actions .doubt-top-link{background:linear-gradient(110deg,#263e60,#26314c);border-color:#526b8d}
-header.top .top-actions .theme-toggle{background:linear-gradient(110deg,#8e2948,#4a315a);border-color:#b64c69;color:#fff}
-header.top #export{background:linear-gradient(110deg,#1c5681,#24456c);border-color:#477eaa;color:#fff}
-body.light-theme header.top{background:linear-gradient(105deg,#fff 0%,#f7edf2 58%,#eaf2fb 100%);border-color:#d8dce8;box-shadow:0 8px 24px #273a5614,inset 0 1px 0 #ffffff}
-body.light-theme header.top .brand h1{color:#1a2940}
+header.top .top-actions .btn{min-height:40px;padding:9px 12px;border-radius:11px;font-size:12px;font-weight:750;white-space:nowrap;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:box-shadow .2s,filter .2s}
+header.top .top-actions .doubt-top-link{background:linear-gradient(120deg,rgba(46,78,119,.78),rgba(39,52,82,.76));border-color:#79a6d466;box-shadow:inset 0 1px 0 #ffffff20}
+header.top .top-actions .theme-toggle{background:linear-gradient(115deg,#ff405d 0%,#df244b 58%,#a52b5b 100%);border-color:#ff687f;color:#fff;box-shadow:0 0 16px #f02d4a45,inset 0 1px 0 #ffffff40}
+header.top #export{background:linear-gradient(120deg,rgba(34,111,169,.9),rgba(37,75,119,.88));border-color:#66b5f080;color:#fff;box-shadow:inset 0 1px 0 #ffffff30}
+header.top .top-actions .btn:hover{filter:brightness(1.12);box-shadow:0 0 18px #ff476a35}
+body.light-theme header.top{background:linear-gradient(110deg,rgba(255,255,255,.82),rgba(255,241,245,.78) 55%,rgba(235,245,255,.82));border-color:#df8fa24d;-webkit-backdrop-filter:blur(18px) saturate(145%);backdrop-filter:blur(18px) saturate(145%);box-shadow:0 10px 28px #273a5618,0 0 18px #d7355020,inset 0 1px 0 #ffffffc9}
+body.light-theme header.top .brand h1{color:#1a2940;text-shadow:none}
 body.light-theme header.top .brand small{color:#66758b}
-body.light-theme header.top .top-actions .doubt-top-link{background:linear-gradient(110deg,#e9eef7,#dce8f6);border-color:#c6d4e5;color:#263c58}
-body.light-theme header.top .top-actions .theme-toggle{background:linear-gradient(110deg,#c83a58,#8f345a);border-color:#bd3e5b;color:#fff}
-body.light-theme header.top #export{background:linear-gradient(110deg,#286da5,#315e91);border-color:#286da5;color:#fff}
+body.light-theme header.top .logo{background:linear-gradient(145deg,#ff526b,#e52a50 55%,#9c315e);box-shadow:0 0 18px #e52a5050,inset 0 1px 0 #ffffff70}
+body.light-theme header.top .top-actions .doubt-top-link{background:linear-gradient(110deg,rgba(230,239,250,.9),rgba(214,229,246,.86));border-color:#a9bfd8;color:#263c58}
+body.light-theme header.top .top-actions .theme-toggle{background:linear-gradient(115deg,#f04460,#d92750 60%,#a42e5e);border-color:#d92750;color:#fff;box-shadow:0 0 14px #d9275030}
+body.light-theme header.top #export{background:linear-gradient(110deg,#287eb9,#315e91);border-color:#286da5;color:#fff}
 @media(max-width:700px){
-  header.top{align-items:flex-start;flex-direction:column;gap:12px;padding:13px;margin-bottom:12px;border-radius:15px}
-  header.top .brand{width:100%;gap:10px}
-  header.top .logo{width:44px;height:44px;border-radius:13px;font-size:25px}
-  header.top .brand h1{font-size:17px;letter-spacing:1.7px}
-  header.top .brand small{font-size:9px;letter-spacing:1px}
-  header.top .top-actions{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-  header.top .top-actions .btn{width:100%;min-width:0;min-height:42px;padding:8px 5px;font-size:11px;line-height:1.2;white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
-  header.top:after{left:12px;right:12px}
+ header.top{align-items:flex-start;flex-direction:column;gap:12px;padding:13px;margin-bottom:12px;border-radius:16px}
+ header.top .brand{width:100%;gap:10px}
+ header.top .logo{width:44px;height:44px;border-radius:13px;font-size:25px}
+ header.top .brand h1{font-size:17px;letter-spacing:1.7px}
+ header.top .brand small{font-size:9px;letter-spacing:1px}
+ header.top .top-actions{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ header.top .top-actions .btn{width:100%;min-width:0;min-height:42px;padding:8px 5px;font-size:11px;line-height:1.2;white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+ header.top:after{left:12px;right:12px}
 }
-@media(max-width:360px){
-  header.top .top-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
-  header.top .top-actions .theme-toggle{grid-column:span 2}
-}
+@media(max-width:360px){header.top .top-actions{grid-template-columns:repeat(2,minmax(0,1fr))}header.top .top-actions .theme-toggle{grid-column:span 2}}
 
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">🕷️</div><div><h1>SPIDEY TRACKER</h1><small>CA INTERMEDIATE · BOTH GROUPS</small></div></div><div class="top-actions"><a class="btn doubt-top-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ChatGPT for doubts">✦ Doubt AI ↗</a><button class="btn theme-toggle" id="themeToggle" type="button">☀️ Light mode</button><button class="btn" id="export">↧ Backup</button></div></header>
